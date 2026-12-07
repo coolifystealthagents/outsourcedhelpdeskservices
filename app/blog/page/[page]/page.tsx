@@ -1,4 +1,3 @@
-import { FeaturedComparison } from "../../FeaturedComparison";
 import { notFound, redirect } from "next/navigation";
 import { Header, Footer } from "../../../components";
 import { blogPosts } from "../../../data";
@@ -51,7 +50,6 @@ export default async function BlogPage({
             ))}
           </nav>
         </div>
-        {n === 2 && <FeaturedComparison />}
       </main>
       <Footer />
     </>

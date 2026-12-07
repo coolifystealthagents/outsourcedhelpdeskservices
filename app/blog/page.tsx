@@ -24,7 +24,7 @@ function BlogCard({post}:{post:(typeof blogPosts)[number]}) {
 }
 
 export default function Blog() {
-  const operationsLibrary = Object.entries(aug19Meta).filter(([, value]) => value.family === "blog");
+  const operationsLibrary = Object.entries(aug19Meta as Record<string, { family: string; title: string; description: string; hero: string }>).filter(([, value]) => value.family === "blog");
   const latestPosts = blogPosts.filter((p) => publishedOn(p, "2026-10-28"));
   const campaignPosts = blogPosts.filter((p) => publishedOn(p, "2026-10-27"));
   const posts = blogPosts.filter((p) => !publishedOn(p, "2026-10-27") && !publishedOn(p, "2026-10-28") && publishedDate(p)).slice(0, 20);

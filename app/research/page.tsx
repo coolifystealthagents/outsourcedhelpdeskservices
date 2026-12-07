@@ -20,7 +20,7 @@ function ResearchCard({post}:{post:(typeof researchPosts)[number]}) {
 }
 
 export default function Research() {
-  const operationsLibrary = Object.entries(aug19Meta).filter(([, value]) => value.family === "research");
+  const operationsLibrary = Object.entries(aug19Meta as Record<string, { family: string; title: string; description: string; hero: string }>).filter(([, value]) => value.family === "research");
   const latestPosts = researchPosts.filter((p) => p.published === "2026-10-28");
   const campaignPosts = researchPosts.filter((p) => p.published === "2026-10-27");
   const earlierPosts = researchPosts.filter((p) => p.published !== "2026-10-27" && p.published !== "2026-10-28");

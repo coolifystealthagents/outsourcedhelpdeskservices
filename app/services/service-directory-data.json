@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/account-access-support",
+        "title": "Account Access Support",
+        "image": "/refresh/account-access-support-20261117.jpg"
+      },
+      {
+        "path": "/services/chat-helpdesk-support",
+        "title": "Chat Helpdesk Support",
+        "image": "/refresh/chat-helpdesk-support-20261117.jpg"
+      },
+      {
+        "path": "/services/dedicated-offshore-help-desk-agents",
+        "title": "Dedicated Offshore Help Desk Specialists",
+        "image": "/service-catalog/dedicated-offshore-help-desk-agents.jpg"
+      },
+      {
+        "path": "/services/digital-employee-experience-support",
+        "title": "Digital Experience Management Services",
+        "image": "/service-catalog/digital-employee-experience-support.jpg"
+      },
+      {
+        "path": "/services/mobile-app-support-services",
+        "title": "Enterprise Mobile App User Support Helpdesk",
+        "image": "/service-catalog/mobile-app-support-services.jpg"
+      },
+      {
+        "path": "/services/helpdesk-quality-review",
+        "title": "Helpdesk Quality Review",
+        "image": "/refresh/helpdesk-quality-review-20261117.jpg"
+      },
+      {
+        "path": "/services/itsm-as-a-service",
+        "title": "ITSM as a Service",
+        "image": "/service-catalog/itsm-as-a-service.jpg"
+      },
+      {
+        "path": "/services/jira-service-management-setup",
+        "title": "Jira Service Management Setup and Configuration",
+        "image": "/service-catalog/jira-service-management-setup.jpg"
+      },
+      {
+        "path": "/services/knowledge-base-maintenance",
+        "title": "Knowledge Base Maintenance",
+        "image": "/service-catalog/knowledge-base-maintenance.jpg"
+      },
+      {
+        "path": "/services/l3-l4-escalation-support",
+        "title": "L3 and L4 Escalation Support",
+        "image": "/service-catalog/l3-l4-escalation-support.jpg"
+      },
+      {
+        "path": "/services/level-one-ticket-triage",
+        "title": "Level One Ticket Triage",
+        "image": "/service-catalog/level-one-ticket-triage.jpg"
+      },
+      {
+        "path": "/services/microsoft-365-user-support",
+        "title": "Microsoft 365 User Support",
+        "image": "/service-catalog/microsoft-365-user-support.jpg"
+      },
+      {
+        "path": "/services/proactive-user-assistance",
+        "title": "Mobile App User Request Handling and Escalation",
+        "image": "/service-catalog/proactive-user-assistance.jpg"
+      },
+      {
+        "path": "/services/password-reset-and-account-creation-support",
+        "title": "Password Reset and User Account Creation Support",
+        "image": "/service-catalog/password-reset-and-account-creation-support.jpg"
+      },
+      {
+        "path": "/services/password-reset-coordination",
+        "title": "Password Reset Coordination",
+        "image": "/refresh/password-reset-coordination-20261117.jpg"
+      },
+      {
+        "path": "/services/outsourced-remote-desktop-support-coordination-services",
+        "title": "Remote User Support Coordination Through Outsourced Helpdesk",
+        "image": "/service-catalog/outsourced-remote-desktop-support-coordination-services.jpg"
+      },
+      {
+        "path": "/services/root-cause-analysis-and-problem-management",
+        "title": "Root Cause Analysis and Problem Management",
+        "image": "/service-catalog/root-cause-analysis-and-problem-management.jpg"
+      },
+      {
+        "path": "/services/saas-user-support",
+        "title": "SaaS User Support",
+        "image": "/refresh/saas-user-support-20261117.jpg"
+      },
+      {
+        "path": "/services/scalable-helpdesk-capacity",
+        "title": "Scalable Offshore Helpdesk Capacity for Growing MSPs",
+        "image": "/service-catalog/scalable-helpdesk-capacity.jpg"
+      },
+      {
+        "path": "/services/ticket-escalation-coordination",
+        "title": "Ticket Escalation Coordination",
+        "image": "/service-catalog/ticket-escalation-coordination.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/bilingual-customer-service-outsourcing",
+        "title": "Bilingual Customer Service Teams (Dominican Republic)",
+        "image": "/service-catalog/bilingual-customer-service-outsourcing.jpg"
+      },
+      {
+        "path": "/services/ecommerce-customer-helpdesk",
+        "title": "Ecommerce Customer Helpdesk",
+        "image": "/service-catalog/ecommerce-customer-helpdesk.jpg"
+      },
+      {
+        "path": "/services/email-helpdesk-support",
+        "title": "Email Helpdesk Support",
+        "image": "/refresh/email-helpdesk-support-20261117.jpg"
+      },
+      {
+        "path": "/services/after-hours-customer-support-coverage",
+        "title": "Extended-Hours Customer Support Coverage",
+        "image": "/service-catalog/after-hours-customer-support-coverage.jpg"
+      },
+      {
+        "path": "/services/outsourced-phone-customer-support",
+        "title": "Phone Customer Service Outsourcing",
+        "image": "/service-catalog/outsourced-phone-customer-support.jpg"
+      },
+      {
+        "path": "/services/social-media-customer-support-outsourcing",
+        "title": "Social Media Customer Service Outsourcing",
+        "image": "/service-catalog/social-media-customer-support-outsourcing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/bug-report-documentation",
+        "title": "Bug Report Documentation",
+        "image": "/refresh/bug-report-documentation-20261117.jpg"
+      },
+      {
+        "path": "/services/outsourced-helpdesk-ticket-backlog-cleanup-services",
+        "title": "Helpdesk Ticket Backlog Cleanup and Audit",
+        "image": "/service-catalog/outsourced-helpdesk-ticket-backlog-cleanup-services.jpg"
+      },
+      {
+        "path": "/services/managed-vpn-support-services",
+        "title": "Managed VPN Support Services: Connectivity Troubleshooting and Access Reporting",
+        "image": "/service-catalog/managed-vpn-support-services.jpg"
+      },
+      {
+        "path": "/services/support-queue-reporting",
+        "title": "Support Queue Reporting",
+        "image": "/service-catalog/support-queue-reporting.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/custom-helpdesk-workflow-design",
+        "title": "Custom Helpdesk Workflow Design and Setup",
+        "image": "/service-catalog/custom-helpdesk-workflow-design.jpg"
+      },
+      {
+        "path": "/services/helpdesk-service-level-agreements",
+        "title": "Helpdesk Service Level Agreement Design and Management for Outsourced Support",
+        "image": "/service-catalog/helpdesk-service-level-agreements.jpg"
+      },
+      {
+        "path": "/services/multi-tier-technical-support-outsourcing",
+        "title": "Tier 1 to Tier 3 Technical Support Outsourcing",
+        "image": "/service-catalog/multi-tier-technical-support-outsourcing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/endpoint-device-management",
+        "title": "Endpoint Device Support Coordination for Helpdesk Teams",
+        "image": "/service-catalog/endpoint-device-management.jpg"
+      },
+      {
+        "path": "/services/msp-helpdesk-onboarding",
+        "title": "Fast MSP Helpdesk Onboarding in 1-2 Weeks",
+        "image": "/service-catalog/msp-helpdesk-onboarding.jpg"
+      },
+      {
+        "path": "/services/outsourced-helpdesk-for-cybersecurity-incident-triage",
+        "title": "Offshore Helpdesk Team for Mid-Sized Companies: Level One Support and Escalation",
+        "image": "/service-catalog/outsourced-helpdesk-for-cybersecurity-incident-triage.jpg"
+      },
+      {
+        "path": "/services/slack-and-teams-it-helpdesk",
+        "title": "Slack and Microsoft Teams IT Request Intake",
+        "image": "/service-catalog/slack-and-teams-it-helpdesk.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/outsourced-helpdesk-vendor-ticket-follow-up-services",
+        "title": "Outsourced Helpdesk Services: Ticket Follow-Up and Handoff Management",
+        "image": "/service-catalog/outsourced-helpdesk-vendor-ticket-follow-up-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/white-label-help-desk-support",
+        "title": "White-Labeled Help Desk Support Under Your Brand",
+        "image": "/service-catalog/white-label-help-desk-support.jpg"
+      }
+    ]
+  }
+]

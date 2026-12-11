@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedServiceMetadata, publishedServiceSlugs, serviceBriefs } from "../published-service-data";
 import refreshContent from '../../_refresh/content.json';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -23,11 +25,13 @@ const images: Record<string, string> = {
 };
 
 export function generateStaticParams() {
-  return services.map((service) => ({ slug: service.slug }));
+  return [...new Set([...services.map(service => service.slug), ...publishedServiceSlugs])].map(slug => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const brief = serviceBriefs[slug];
+  if (brief) return publishedServiceMetadata(brief, slug);
   const service = services.find((item) => item.slug === slug);
   if (!service) return { title: 'Service not found' };
   const photo = refreshContent.services.find((item) => item.slug === slug);
@@ -41,6 +45,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const brief = serviceBriefs[slug];
+  if (brief && !brief.existing) {
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+  }
+
   const service = services.find((item) => item.slug === slug);
   const content = serviceContent[slug];
   if (!service || !content) notFound();
@@ -74,7 +83,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <p>{content.audience}</p>
             <a className="btn primary" href="/contact-us">Discuss this service</a>
           </div>
-          <img className="service-hero-image" src={photo.image} alt={photo.imageAlt} />
+          <img className="service-hero-image" src={brief?.photo ?? photo.image} alt={brief?.alt ?? photo.imageAlt} />
         </div>
       </section>
 
@@ -151,7 +160,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <p>Bring representative work, source guidance, access limits, exception owners, and review criteria. We can use them to shape a staffing and handoff brief without assuming authority your team has not delegated.</p>
         <a className="btn primary" href="/contact-us">Build the operating brief</a>
       </section>
-    </main>
+    <MappedServiceBrief slug={slug} /></main>
     <Footer />
   </>;
 }

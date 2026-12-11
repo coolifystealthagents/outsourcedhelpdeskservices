@@ -1,3 +1,4 @@
+import { publishedServiceSlugs } from "../services/published-service-data";
 import aug19Meta from '../aug19-meta.json';
 import { site, services, blogPosts, researchPosts } from '../data';
 
@@ -5,7 +6,7 @@ export function GET(){
   const base=`https://${String(site.domain).toLowerCase()}`;
   const pages=Math.max(1,Math.ceil(blogPosts.length/20));
   const aug19Paths=Object.entries(aug19Meta).map(([slug,value])=>`/${(value as {family:string}).family}/${slug}`);
-  const paths=[...aug19Paths,'','/services','/about','/blog','/research','/contact-us','/privacy','/terms','/cancellation-policy',...services.map(s=>`/services/${s.slug}`),...blogPosts.map(p=>`/blog/${p.slug}`),...researchPosts.map(p=>`/research/${p.slug}`),...Array.from({length:Math.max(0,pages-1)},(_,i)=>`/blog/page/${i+2}`)];
+  const paths=[...aug19Paths,'','/services','/about','/blog','/research','/contact-us','/privacy','/terms','/cancellation-policy',...publishedServiceSlugs.map(slug=>`/services/${slug}`),...services.map(s=>`/services/${s.slug}`),...blogPosts.map(p=>`/blog/${p.slug}`),...researchPosts.map(p=>`/research/${p.slug}`),...Array.from({length:Math.max(0,pages-1)},(_,i)=>`/blog/page/${i+2}`)];
   const body=Array.from(new Set(paths)).map(path=>`<url><loc>${base}${path}</loc></url>`).join('');
   return new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${body}</urlset>`,{headers:{'content-type':'application/xml'}});
 }

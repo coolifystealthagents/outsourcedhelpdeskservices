@@ -1,0 +1,1186 @@
+{
+  "white-label-help-desk-support": {
+    "existing": false,
+    "title": "White-Labeled Help Desk Support Under Your Brand",
+    "group": "channels",
+    "deliverable": "A white-label channel plan with approved greetings, signature rules and an escalation directory.",
+    "example": "A customer emails the channel using the client’s brand name. Reply with the approved identity and send contractual questions to the client’s relationship owner.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A white-label channel plan with approved greetings, signature rules and an escalation directory.",
+    "workflow": [
+      {
+        "title": "Branded phone, chat and email channels",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Client-facing identity and greeting scripts",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Brand visibility and client loyalty impact",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A white-label channel plan with approved greetings, signature rules and an escalation directory."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A white-label channel plan with approved greetings, signature rules and an escalation directory."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/white-label-help-desk-support.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Executive Assistant Virtual Assistant"
+  },
+  "ticket-escalation-coordination": {
+    "existing": true,
+    "title": "Ticket Prioritization and Consistent Technician Routing",
+    "group": "tickets",
+    "deliverable": "A prioritized escalation record with interaction history, assigned queue and next response owner.",
+    "example": "A returning customer reports the original fault after an overnight handoff. Link the earlier ticket and preserve its history so the assigned technician can continue without starting a duplicate.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A prioritized escalation record with interaction history, assigned queue and next response owner.",
+    "workflow": [
+      {
+        "title": "Real-time request prioritization",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Time zone and interaction-history routing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Same-technician continuity",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A prioritized escalation record with interaction history, assigned queue and next response owner."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A prioritized escalation record with interaction history, assigned queue and next response owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ticket-escalation-coordination.jpg",
+    "alt": "One person reviewing a routine correction during Ticket Escalation Coordination"
+  },
+  "support-queue-reporting": {
+    "existing": true,
+    "title": "Help Desk SLA Monitoring and Analytics",
+    "group": "quality",
+    "deliverable": "A queue and SLA report with clock rules, aged work and a review list for disputed data.",
+    "example": "A ticket appears overdue even though work paused while waiting on the customer. Show both elapsed and policy-adjusted time and ask the SLA owner to confirm which figure belongs in reporting.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A queue and SLA report with clock rules, aged work and a review list for disputed data.",
+    "workflow": [
+      {
+        "title": "Dashboard metrics and KPIs",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "SLA monitoring methodology",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Continuous improvement review process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A queue and SLA report with clock rules, aged work and a review list for disputed data."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A queue and SLA report with clock rules, aged work and a review list for disputed data."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/support-queue-reporting.jpg",
+    "alt": "Receiving the first work item of a shift during Operational Follow-Through and Task Monitoring"
+  },
+  "scalable-helpdesk-capacity": {
+    "existing": false,
+    "title": "Scalable Offshore Helpdesk Capacity for Growing MSPs",
+    "group": "channels",
+    "deliverable": "A capacity plan with staffing windows, expected queues and overflow routing rules.",
+    "example": "A product launch grows the inbox faster than the active shift can handle. Apply the agreed coverage threshold and notify the queue owner before opening overflow.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A capacity plan with staffing windows, expected queues and overflow routing rules.",
+    "workflow": [
+      {
+        "title": "Capacity Ramp-Up Process",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Pricing Per Added Technician",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "New Client Onboarding Support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A capacity plan with staffing windows, expected queues and overflow routing rules."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A capacity plan with staffing windows, expected queues and overflow routing rules."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/scalable-helpdesk-capacity.jpg",
+    "alt": "Checking a discrepancy against a second source during Routine Operations Task Delegation"
+  },
+  "dedicated-offshore-help-desk-agents": {
+    "existing": false,
+    "title": "Dedicated Offshore Help Desk Specialists",
+    "group": "channels",
+    "deliverable": "A dedicated agent ramp plan with access requests, supervised practice and a launch checklist.",
+    "example": "A new agent completes training but lacks access to the account directory. Keep affected tickets with an authorized agent until the system owner approves access.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A dedicated agent ramp plan with access requests, supervised practice and a launch checklist.",
+    "workflow": [
+      {
+        "title": "Agent training and onboarding",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Pricing and staffing models",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality assurance and monitoring",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A dedicated agent ramp plan with access requests, supervised practice and a launch checklist."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A dedicated agent ramp plan with access requests, supervised practice and a launch checklist."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/dedicated-offshore-help-desk-agents.jpg",
+    "alt": "A quiet moment immediately after the task during Knowledge Base Maintenance"
+  },
+  "after-hours-customer-support-coverage": {
+    "existing": false,
+    "title": "Extended-Hours Customer Support Coverage",
+    "group": "channels",
+    "deliverable": "An after-hours roster and a handoff report with overnight issues, on-call pages and next actions.",
+    "example": "A routine login issue arrives alongside a service outage report. Follow the overnight priorities and page the on-call lead only for the approved incident threshold.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An after-hours roster and a handoff report with overnight issues, on-call pages and next actions.",
+    "workflow": [
+      {
+        "title": "Coverage for hours you cannot staff",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Queue overflow handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Volume-swing flexibility",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An after-hours roster and a handoff report with overnight issues, on-call pages and next actions."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An after-hours roster and a handoff report with overnight issues, on-call pages and next actions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/after-hours-customer-support-coverage.jpg",
+    "alt": "An anonymous workstation between appointments during Chat Helpdesk Support"
+  },
+  "outsourced-phone-customer-support": {
+    "existing": false,
+    "title": "Phone Customer Service Outsourcing",
+    "group": "channels",
+    "deliverable": "A phone coverage brief with call routes, approved scripts and callback ownership.",
+    "example": "A caller disconnects before verification. Record the callback request without adding private account information to the voicemail.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A phone coverage brief with call routes, approved scripts and callback ownership.",
+    "workflow": [
+      {
+        "title": "What outsourced customer service covers",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Escalation rules and brand voice",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Bilingual teams in the Dominican Republic",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A phone coverage brief with call routes, approved scripts and callback ownership."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A phone coverage brief with call routes, approved scripts and callback ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-phone-customer-support.jpg",
+    "alt": "A brief question between two colleagues during Password Reset Coordination"
+  },
+  "bilingual-customer-service-outsourcing": {
+    "existing": false,
+    "title": "Bilingual Customer Service Teams (Dominican Republic)",
+    "group": "channels",
+    "deliverable": "A language coverage matrix, approved response examples and an escalation route for translation review.",
+    "example": "A caller switches language while discussing a sensitive account issue. Transfer through the authorized coverage path and keep the original request attached.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A language coverage matrix, approved response examples and an escalation route for translation review.",
+    "workflow": [
+      {
+        "title": "Bilingual agent teams",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Dominican Republic and Philippines partner coverage",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Agent retention and 80% employee NPS",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A language coverage matrix, approved response examples and an escalation route for translation review."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A language coverage matrix, approved response examples and an escalation route for translation review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/bilingual-customer-service-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated during Ecommerce Customer Helpdesk"
+  },
+  "social-media-customer-support-outsourcing": {
+    "existing": false,
+    "title": "Social Media Customer Service Outsourcing",
+    "group": "channels",
+    "deliverable": "A social queue playbook covering public replies, private escalation and moderation handoffs.",
+    "example": "A customer posts an order reference publicly. Move the interaction to the approved private channel and flag the public evidence under the moderation policy.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A social queue playbook covering public replies, private escalation and moderation handoffs.",
+    "workflow": [
+      {
+        "title": "Social channel handling",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Brand voice and never-say rules",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation to client team",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A social queue playbook covering public replies, private escalation and moderation handoffs."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A social queue playbook covering public replies, private escalation and moderation handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/social-media-customer-support-outsourcing.jpg",
+    "alt": "Receiving the first work item of a shift during Customer Win-Back Call Campaigns"
+  },
+  "msp-helpdesk-onboarding": {
+    "existing": false,
+    "title": "Fast MSP Helpdesk Onboarding in 1-2 Weeks",
+    "group": "tickets",
+    "deliverable": "An MSP onboarding packet with supported clients, identity checks, system ownership and handoff rules.",
+    "example": "A technician’s permissions cover one contracted client but the first request concerns another. Route it under the relevant tenant procedure instead of sharing access.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An MSP onboarding packet with supported clients, identity checks, system ownership and handoff rules.",
+    "workflow": [
+      {
+        "title": "Onboarding Timeline and Milestones",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Knowledge Transfer and Documentation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Go-Live Readiness Checklist",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An MSP onboarding packet with supported clients, identity checks, system ownership and handoff rules."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An MSP onboarding packet with supported clients, identity checks, system ownership and handoff rules."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/msp-helpdesk-onboarding.jpg",
+    "alt": "Preparing an item for handoff during Email Helpdesk Support"
+  },
+  "level-one-ticket-triage": {
+    "existing": true,
+    "title": "Level One Ticket Triage Services: Rules-Based Prioritization and Routing",
+    "group": "tickets",
+    "deliverable": "A ticket triage matrix, ticket intake checklist and documented criteria for handoffs.",
+    "example": "A user reports a blank application screen just as three others contact the desk. Record affected accounts and time of onset before the lead determines whether to group the tickets.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A ticket triage matrix, ticket intake checklist and documented criteria for handoffs.",
+    "workflow": [
+      {
+        "title": "Triage Rules Matrix (Priority, Category, Routing Criteria)",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Escalation and Handoff Notes",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Triage Accuracy and Queue Health Reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A ticket triage matrix, ticket intake checklist and documented criteria for handoffs."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A ticket triage matrix, ticket intake checklist and documented criteria for handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/level-one-ticket-triage.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Level One Ticket Triage"
+  },
+  "microsoft-365-user-support": {
+    "existing": false,
+    "title": "Microsoft 365 User Support",
+    "group": "access",
+    "deliverable": "A Microsoft 365 request intake guide with known issue categories, access approvals and administrator handoffs.",
+    "example": "A user starts receiving duplicate calendar invitations after a mailbox change. Record when it began and hand off the service history to the Microsoft 365 owner.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with an authorized service request, the approved identity check and escalation policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Microsoft 365 request intake guide with known issue categories, access approvals and administrator handoffs.",
+    "workflow": [
+      {
+        "title": "Supported M365 request types",
+        "description": "Start with an authorized service request, the approved identity check and escalation policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Cross-platform device coverage",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation path to administration",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Microsoft 365 request intake guide with known issue categories, access approvals and administrator handoffs."
+      }
+    ],
+    "start": "Bring an authorized service request, the approved identity check and escalation policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Microsoft 365 request intake guide with known issue categories, access approvals and administrator handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized service request, the approved identity check and escalation policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/microsoft-365-user-support.jpg",
+    "alt": "A practical bottleneck being resolved during Account Access Support"
+  },
+  "ecommerce-customer-helpdesk": {
+    "existing": true,
+    "title": "Outsourced Ecommerce Customer Helpdesk",
+    "group": "channels",
+    "deliverable": "A queue of retail support cases, approved replies and documented refund or order exceptions.",
+    "example": "A customer sees a delivered scan but has no parcel. Check the order and carrier history, record the confirmation, and hand off the claim under the merchant’s policy.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A queue of retail support cases, approved replies and documented refund or order exceptions.",
+    "workflow": [
+      {
+        "title": "Order-Issue Ticket Categories and Handling Steps",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Refund Approval and Escalation Flow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Sample Resolved Tickets and Handoff Notes",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A queue of retail support cases, approved replies and documented refund or order exceptions."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A queue of retail support cases, approved replies and documented refund or order exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ecommerce-customer-helpdesk.jpg",
+    "alt": "An informal walk-through in the working space during Ecommerce Customer Helpdesk"
+  },
+  "slack-and-teams-it-helpdesk": {
+    "existing": false,
+    "title": "Slack and Microsoft Teams IT Request Intake",
+    "group": "channels",
+    "deliverable": "A Slack or Teams intake map with approved channels, acknowledgment templates and ticket links.",
+    "example": "A workplace request arrives in a public chat with private account details. Ask the user to move to the approved channel and retain only the permitted ticket information.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Slack or Teams intake map with approved channels, acknowledgment templates and ticket links.",
+    "workflow": [
+      {
+        "title": "Chat-based request intake",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ticket creation and status updates",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Approval handling inside chat",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Slack or Teams intake map with approved channels, acknowledgment templates and ticket links."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Slack or Teams intake map with approved channels, acknowledgment templates and ticket links."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/slack-and-teams-it-helpdesk.jpg",
+    "alt": "A colleague explaining one small detail during Real Estate Lead Intake"
+  },
+  "helpdesk-service-level-agreements": {
+    "existing": false,
+    "title": "Helpdesk Service Level Agreement Design and Management for Outsourced Support",
+    "group": "quality",
+    "deliverable": "A helpdesk SLA draft with a priority matrix, measurement windows and escalation checkpoints for sign-off.",
+    "example": "A high-priority ticket starts near closing time. Record the calendar and timezone the SLA owner approved before determining the response window.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A helpdesk SLA draft with a priority matrix, measurement windows and escalation checkpoints for sign-off.",
+    "workflow": [
+      {
+        "title": "What We Define in Your Helpdesk SLA (response and resolution targets, priority tiers, escalation paths)",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "How We Monitor and Report SLA Performance (dashboards, breach alerts, monthly reviews)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "How We Improve SLAs Over Time (target recalibration, root-cause review of misses, change control)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A helpdesk SLA draft with a priority matrix, measurement windows and escalation checkpoints for sign-off."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A helpdesk SLA draft with a priority matrix, measurement windows and escalation checkpoints for sign-off."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/helpdesk-service-level-agreements.jpg",
+    "alt": "The person responsible taking a call during Chat Helpdesk Support"
+  },
+  "root-cause-analysis-and-problem-management": {
+    "existing": false,
+    "title": "Root Cause Analysis and Problem Management",
+    "group": "quality",
+    "deliverable": "A recurring-issue register with event timelines, operational evidence and action owners.",
+    "example": "Four incidents share a symptom after a release. Group the evidence for the problem owner while leaving root cause open until engineering verifies it.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A recurring-issue register with event timelines, operational evidence and action owners.",
+    "workflow": [
+      {
+        "title": "Written RCA format",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Recurring incident tracking",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Permanent fix follow-through",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A recurring-issue register with event timelines, operational evidence and action owners."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A recurring-issue register with event timelines, operational evidence and action owners."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/root-cause-analysis-and-problem-management.jpg",
+    "alt": "A brief question between two colleagues during Operational Follow-Through and Task Monitoring"
+  },
+  "l3-l4-escalation-support": {
+    "existing": false,
+    "title": "L3 and L4 Escalation Support",
+    "group": "tickets",
+    "deliverable": "A senior escalation handoff with issue history, affected services and outstanding vendor actions.",
+    "example": "A vendor asks for an example that includes customer data. Follow the approved redaction rules and have the system owner clear any external evidence before sending.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A senior escalation handoff with issue history, affected services and outstanding vendor actions.",
+    "workflow": [
+      {
+        "title": "Escalation tiers and handoff rules",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Vendor engineering liaison",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Priority-based response targets",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A senior escalation handoff with issue history, affected services and outstanding vendor actions."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A senior escalation handoff with issue history, affected services and outstanding vendor actions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/l3-l4-escalation-support.jpg",
+    "alt": "Sorting completed and outstanding work during Ticket Escalation Coordination"
+  },
+  "outsourced-helpdesk-vendor-ticket-follow-up-services": {
+    "existing": false,
+    "title": "Outsourced Helpdesk Services: Ticket Follow-Up and Handoff Management",
+    "group": "tickets",
+    "deliverable": "A vendor ticket tracker with ETA changes, case owner and approved escalation dates.",
+    "example": "A vendor marks a request solved even though the user can still reproduce it. Reopen through the approved route with updated evidence and keep the internal owner informed.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A vendor ticket tracker with ETA changes, case owner and approved escalation dates.",
+    "workflow": [
+      {
+        "title": "Level 1 ticket triage and categorization rules",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Escalation handoffs with documented context transfer",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Follow-up cadence and resolution confirmation with end users",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A vendor ticket tracker with ETA changes, case owner and approved escalation dates."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A vendor ticket tracker with ETA changes, case owner and approved escalation dates."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-helpdesk-vendor-ticket-follow-up-services.jpg",
+    "alt": "Looking up a reference before making a decision during Workflow and SOP Management"
+  },
+  "outsourced-remote-desktop-support-coordination-services": {
+    "existing": false,
+    "title": "Remote User Support Coordination Through Outsourced Helpdesk",
+    "group": "access",
+    "deliverable": "A remote support coordination guide covering authorization, appointment details and technician handoff.",
+    "example": "A user requests a remote session outside their standard working hours. Confirm policy and consent before connecting them with an authorized technician.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with an authorized service request, the approved identity check and escalation policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A remote support coordination guide covering authorization, appointment details and technician handoff.",
+    "workflow": [
+      {
+        "title": "Intake and verification of remote support requests",
+        "description": "Start with an authorized service request, the approved identity check and escalation policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Scheduling and coordination of remote support sessions",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Ticket documentation and user follow-up after resolution",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A remote support coordination guide covering authorization, appointment details and technician handoff."
+      }
+    ],
+    "start": "Bring an authorized service request, the approved identity check and escalation policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A remote support coordination guide covering authorization, appointment details and technician handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized service request, the approved identity check and escalation policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-remote-desktop-support-coordination-services.jpg",
+    "alt": "One person reviewing a routine correction during Scheduling and Meeting Coordination"
+  },
+  "outsourced-helpdesk-ticket-backlog-cleanup-services": {
+    "existing": false,
+    "title": "Helpdesk Ticket Backlog Cleanup and Audit",
+    "group": "tickets",
+    "deliverable": "A backlog review worksheet with duplicate candidates, idle cases and an assigned decision on every disposition.",
+    "example": "A closed-looking ticket still has a pending replacement order. Keep it out of the proposed close list until the order owner confirms completion.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A backlog review worksheet with duplicate candidates, idle cases and an assigned decision on every disposition.",
+    "workflow": [
+      {
+        "title": "Backlog Audit and Categorization",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Closure and Escalation Workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Cleanup Summary Report",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A backlog review worksheet with duplicate candidates, idle cases and an assigned decision on every disposition."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A backlog review worksheet with duplicate candidates, idle cases and an assigned decision on every disposition."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-helpdesk-ticket-backlog-cleanup-services.jpg",
+    "alt": "Looking up a reference before making a decision during Helpdesk Quality Review"
+  },
+  "custom-helpdesk-workflow-design": {
+    "existing": false,
+    "title": "Custom Helpdesk Workflow Design and Setup",
+    "group": "quality",
+    "deliverable": "A workflow map with ticket states, entry and exit conditions and sample routing tests.",
+    "example": "A proposed status would let agents close unassigned requests. Add a review checkpoint and ask the owner to approve the revised workflow in a sandbox.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A workflow map with ticket states, entry and exit conditions and sample routing tests.",
+    "workflow": [
+      {
+        "title": "Ticket Categories, Routing Rules and Escalation Paths",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Approval Steps, Service Levels and Handoff Procedures",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Documentation, Agent Training and Ongoing Workflow Tuning",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A workflow map with ticket states, entry and exit conditions and sample routing tests."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A workflow map with ticket states, entry and exit conditions and sample routing tests."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/custom-helpdesk-workflow-design.jpg",
+    "alt": "Checking a discrepancy against a second source during Helpdesk Quality Review"
+  },
+  "outsourced-helpdesk-for-cybersecurity-incident-triage": {
+    "existing": false,
+    "title": "Offshore Helpdesk Team for Mid-Sized Companies: Level One Support and Escalation",
+    "group": "tickets",
+    "deliverable": "A first-line team coverage and escalation guide with defensive incident reporting boundaries.",
+    "example": "Several users receive an unexpected message that asks them to sign in. Document the reports and alert the security team using its existing incident channel.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A first-line team coverage and escalation guide with defensive incident reporting boundaries.",
+    "workflow": [
+      {
+        "title": "Dedicated offshore helpdesk staffing and onboarding",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Level One ticket triage and escalation routing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Coordination with cloud and endpoint support teams",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A first-line team coverage and escalation guide with defensive incident reporting boundaries."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A first-line team coverage and escalation guide with defensive incident reporting boundaries."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-helpdesk-for-cybersecurity-incident-triage.jpg",
+    "alt": "A detail of the actual tools in use during Level One Ticket Triage"
+  },
+  "jira-service-management-setup": {
+    "existing": false,
+    "title": "Jira Service Management Setup and Configuration",
+    "group": "quality",
+    "deliverable": "A Jira Service Management configuration proposal, test cases and an approved-change handoff.",
+    "example": "An approval rule sends hardware requests to the software owner. Recreate the approved test scenario in a sandbox and have the service owner confirm the corrected routing.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Jira Service Management configuration proposal, test cases and an approved-change handoff.",
+    "workflow": [
+      {
+        "title": "Portal and request types",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Queues, SLAs and routing rules",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Knowledge base and reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Jira Service Management configuration proposal, test cases and an approved-change handoff."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Jira Service Management configuration proposal, test cases and an approved-change handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/jira-service-management-setup.jpg",
+    "alt": "Preparing an item for handoff during Outbound Lead Qualification"
+  },
+  "proactive-user-assistance": {
+    "existing": false,
+    "title": "Mobile App User Request Handling and Escalation",
+    "group": "quality",
+    "deliverable": "A proactive assistance worklist with eligible triggers, outreach templates and opt-out tracking.",
+    "example": "The desk sees repeat requests for a known import problem. Share the approved fix instructions through the designated channel and hand unresolved cases to the application owner.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A proactive assistance worklist with eligible triggers, outreach templates and opt-out tracking.",
+    "workflow": [
+      {
+        "title": "Supported intake channels",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Request prioritization rules",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "L2 escalation workflow",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A proactive assistance worklist with eligible triggers, outreach templates and opt-out tracking."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A proactive assistance worklist with eligible triggers, outreach templates and opt-out tracking."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/proactive-user-assistance.jpg",
+    "alt": "A check before sending something out during Project Coordinator Virtual Assistant"
+  },
+  "knowledge-base-maintenance": {
+    "existing": true,
+    "title": "Outsourced Knowledge Base Management",
+    "group": "quality",
+    "deliverable": "A maintained article register, reviewed drafts and an overdue review list tied to source instructions.",
+    "example": "A reset procedure changes after a software update. Mark the current article for review, attach the observed change and keep it in draft until an administrator confirms the new steps.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A maintained article register, reviewed drafts and an overdue review list tied to source instructions.",
+    "workflow": [
+      {
+        "title": "Article creation and update process",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Recommendation and tagging approach",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Documentation review cadence",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A maintained article register, reviewed drafts and an overdue review list tied to source instructions."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A maintained article register, reviewed drafts and an overdue review list tied to source instructions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/knowledge-base-maintenance.jpg",
+    "alt": "Following up on one missing piece during Knowledge Base Maintenance"
+  },
+  "endpoint-device-management": {
+    "existing": false,
+    "title": "Endpoint Device Support Coordination for Helpdesk Teams",
+    "group": "access",
+    "deliverable": "A provisioning queue with request references, prerequisites and endpoint-engineer handoff notes.",
+    "example": "A replacement laptop requires an app that is missing from the standard build. Add the request to the provisioning ticket for endpoint approval.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with an authorized service request, the approved identity check and escalation policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A provisioning queue with request references, prerequisites and endpoint-engineer handoff notes.",
+    "workflow": [
+      {
+        "title": "Device provisioning request intake and triage",
+        "description": "Start with an authorized service request, the approved identity check and escalation policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Configuration and software deployment ticket coordination",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Escalation handoffs to endpoint management engineers",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A provisioning queue with request references, prerequisites and endpoint-engineer handoff notes."
+      }
+    ],
+    "start": "Bring an authorized service request, the approved identity check and escalation policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A provisioning queue with request references, prerequisites and endpoint-engineer handoff notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized service request, the approved identity check and escalation policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/endpoint-device-management.jpg",
+    "alt": "A check before sending something out during Email Helpdesk Support"
+  },
+  "managed-vpn-support-services": {
+    "existing": false,
+    "title": "Managed VPN Support Services: Connectivity Troubleshooting and Access Reporting",
+    "group": "access",
+    "deliverable": "A VPN first-response playbook with known symptoms, approved checks and an administrator escalation report.",
+    "example": "A user can connect from the office but fails remotely after a device replacement. Record the client-reported symptom and route any enrollment or credential change to the authorized owner.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with an authorized service request, the approved identity check and escalation policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A VPN first-response playbook with known symptoms, approved checks and an administrator escalation report.",
+    "workflow": [
+      {
+        "title": "Level One VPN Connectivity Triage and Ticket Logging",
+        "description": "Start with an authorized service request, the approved identity check and escalation policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Remote Access Account Support and Credential Reset Coordination",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Documented Escalation Handoffs and Recurring Access Report Reviews",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A VPN first-response playbook with known symptoms, approved checks and an administrator escalation report."
+      }
+    ],
+    "start": "Bring an authorized service request, the approved identity check and escalation policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A VPN first-response playbook with known symptoms, approved checks and an administrator escalation report."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized service request, the approved identity check and escalation policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/managed-vpn-support-services.jpg",
+    "alt": "Receiving the first work item of a shift during Account Access Support"
+  },
+  "multi-tier-technical-support-outsourcing": {
+    "existing": false,
+    "title": "Tier 1 to Tier 3 Technical Support Outsourcing",
+    "group": "tickets",
+    "deliverable": "A tiered coverage map with entry criteria, sample escalations and role-based permissions.",
+    "example": "A product behavior is reproducible only on an older supported version. Record the environment and assign it to the tier named in the product support matrix.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with the original ticket, impact criteria and the assigned queue. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A tiered coverage map with entry criteria, sample escalations and role-based permissions.",
+    "workflow": [
+      {
+        "title": "Tier 1 triage and escalation workflow",
+        "description": "Start with the original ticket, impact criteria and the assigned queue. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Tier 2 and Tier 3 troubleshooting coverage",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Product lifecycle support alignment",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A tiered coverage map with entry criteria, sample escalations and role-based permissions."
+      }
+    ],
+    "start": "Bring the original ticket, impact criteria and the assigned queue. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A tiered coverage map with entry criteria, sample escalations and role-based permissions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the original ticket, impact criteria and the assigned queue. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/multi-tier-technical-support-outsourcing.jpg",
+    "alt": "The person responsible taking a call during Real Estate Lead Intake"
+  },
+  "itsm-as-a-service": {
+    "existing": false,
+    "title": "ITSM as a Service",
+    "group": "quality",
+    "deliverable": "An ITSM scope and operating calendar covering workflow governance, reporting and change ownership.",
+    "example": "Two teams use different terms for the same incident priority. Record the definitions side by side and ask the process owner to approve a single mapping.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An ITSM scope and operating calendar covering workflow governance, reporting and change ownership.",
+    "workflow": [
+      {
+        "title": "ITSM process and workflow design",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ticket management and reporting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Supplemental vs full outsourcing models",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An ITSM scope and operating calendar covering workflow governance, reporting and change ownership."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An ITSM scope and operating calendar covering workflow governance, reporting and change ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/itsm-as-a-service.jpg",
+    "alt": "An informal walk-through in the working space during Call Quality Assurance"
+  },
+  "digital-employee-experience-support": {
+    "existing": false,
+    "title": "Digital Experience Management Services",
+    "group": "quality",
+    "deliverable": "A user-experience issue register with trends, representative reports and the route to the platform owner.",
+    "example": "A new update makes a common task slower for one user group. Gather authorized examples by device and workflow so the owner can prioritize investigation.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with representative source records, agreed review criteria and the process owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A user-experience issue register with trends, representative reports and the route to the platform owner.",
+    "workflow": [
+      {
+        "title": "Omnichannel support channels",
+        "description": "Start with representative source records, agreed review criteria and the process owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Automation and AI workflow design",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Employee satisfaction measurement",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A user-experience issue register with trends, representative reports and the route to the platform owner."
+      }
+    ],
+    "start": "Bring representative source records, agreed review criteria and the process owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A user-experience issue register with trends, representative reports and the route to the platform owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide representative source records, agreed review criteria and the process owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/digital-employee-experience-support.jpg",
+    "alt": "A colleague explaining one small detail during SaaS User Support"
+  },
+  "password-reset-and-account-creation-support": {
+    "existing": false,
+    "title": "Password Reset and User Account Creation Support",
+    "group": "access",
+    "deliverable": "A combined reset and account-provisioning checklist with recorded verification and system owner approval.",
+    "example": "A manager requests mailbox access for a new hire before their start date. Record the request and wait for the identity owner’s approved start and permissions.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with an authorized service request, the approved identity check and escalation policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A combined reset and account-provisioning checklist with recorded verification and system owner approval.",
+    "workflow": [
+      {
+        "title": "Password reset handling",
+        "description": "Start with an authorized service request, the approved identity check and escalation policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "User account creation and permissions",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Mailbox and distribution list setup",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A combined reset and account-provisioning checklist with recorded verification and system owner approval."
+      }
+    ],
+    "start": "Bring an authorized service request, the approved identity check and escalation policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A combined reset and account-provisioning checklist with recorded verification and system owner approval."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an authorized service request, the approved identity check and escalation policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/password-reset-and-account-creation-support.jpg",
+    "alt": "Finishing the last open item before leaving during Password Reset Coordination"
+  },
+  "mobile-app-support-services": {
+    "existing": false,
+    "title": "Enterprise Mobile App User Support Helpdesk",
+    "group": "channels",
+    "deliverable": "A mobile-app support queue with device context, version history and engineering escalation templates.",
+    "example": "A customer sees an empty order history after upgrading the app. Record the observed behavior and device context without asking them to transmit credentials.",
+    "owner": "Your service owner authorizes access, production changes and escalation. The desk works in approved systems under documented verification rules and routes security decisions to your designated team.",
+    "intro": "Start with approved channel hours, response rules and a named service owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A mobile-app support queue with device context, version history and engineering escalation templates.",
+    "workflow": [
+      {
+        "title": "Tier 1 Triage and Troubleshooting for Mobile App Users",
+        "description": "Start with approved channel hours, response rules and a named service owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Defined Escalation Paths to Developer and Engineering Teams",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Ticket Trend Reporting for Continuous Improvement",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A mobile-app support queue with device context, version history and engineering escalation templates."
+      }
+    ],
+    "start": "Bring approved channel hours, response rules and a named service owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A mobile-app support queue with device context, version history and engineering escalation templates."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved channel hours, response rules and a named service owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/mobile-app-support-services.jpg",
+    "alt": "Preparing the next day’s materials during SaaS User Support"
+  }
+}

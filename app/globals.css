@@ -221,3 +221,8 @@ main .support-planning .article-banner :is(h2,p){color:#242333!important;letter-
 main .support-planning .article-banner h2{font-size:1.45rem!important;line-height:1.18!important;margin:12px 0}
 main .support-planning .article-banner p{font-size:1rem!important;line-height:1.5!important}
 main .support-planning .article-banner a{color:white!important;background:#604aa5!important;border-radius:5px!important;padding:14px 18px!important;box-shadow:none!important;font-size:1rem!important}
+
+main.sheet-article-page .editorial-layout .editorial-side-cta{background:#302b47!important;border-radius:6px!important;color:#fff!important}
+main.sheet-article-page .editorial-layout .editorial-side-cta a[href="/contact-us"]{border-radius:5px!important;background:#eeebf7!important;color:#242333!important}
+main.editorial-index .editorial-card-grid:has(> a:only-child){grid-template-columns:1fr}
+@media(min-width:820px){main.editorial-index .editorial-card-grid>a:only-child{display:grid;grid-template-columns: minmax(280px,40%) 1fr;align-items:center;gap:2rem}}

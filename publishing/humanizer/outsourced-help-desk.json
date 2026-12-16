@@ -1,0 +1,21 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourced-help-desk.before.md",
+  "before_sha256": "088e6952d96e915f216f7e4ce292109cc6fc571d242e13f17125572e64e2a5a1",
+  "audit_path": "publishing/humanizer/outsourced-help-desk.audit.md",
+  "final_sha256": "959a5d38fe6dcec41e7a0041266627330ab72a5dc3d586a1e0c073c77db4eb1c",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "Outsourced help desk",
+    "What is an outsourced help desk service?",
+    "Core features and capabilities",
+    "Typical pricing models and cost factors",
+    "Benefits of an outsourced help desk",
+    "How to evaluate and select a provider",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

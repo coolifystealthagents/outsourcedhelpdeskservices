@@ -31,9 +31,10 @@ export const services = [
 ] as const;
 
 import { december15BlogArticles } from './dec15-batch';
+import { december16BlogArticles } from './dec16-batch';
 
 type HelpdeskBlogPost = { slug: string; title: string; metaTitle?: string; excerpt: string; minutes: number; heroImage?: string; published?: string; updated?: string; body?: readonly string[]; sources?: readonly { name: string; url: string }[]; cta?: { href: string; label: string }; sheet?: boolean; contextualLink?: { after: number; lead: string; href: string; label: string } };
-export const blogPosts: HelpdeskBlogPost[] = [...(december15BlogArticles as unknown as HelpdeskBlogPost[])];
+export const blogPosts: HelpdeskBlogPost[] = [...(december16BlogArticles as unknown as HelpdeskBlogPost[]), ...(december15BlogArticles as unknown as HelpdeskBlogPost[])];
 
 export const blogDetails = {};
 

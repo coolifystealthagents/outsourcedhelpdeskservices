@@ -226,3 +226,9 @@ main.sheet-article-page .editorial-layout .editorial-side-cta{background:#302b47
 main.sheet-article-page .editorial-layout .editorial-side-cta a[href="/contact-us"]{border-radius:5px!important;background:#eeebf7!important;color:#242333!important}
 main.editorial-index .editorial-card-grid:has(> a:only-child){grid-template-columns:1fr}
 @media(min-width:820px){main.editorial-index .editorial-card-grid>a:only-child{display:grid;grid-template-columns: minmax(280px,40%) 1fr;align-items:center;gap:2rem}}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="outsourcedhelpdeskservices.com/"],[href$="outsourcedhelpdeskservices.com"])) body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="outsourcedhelpdeskservices.com/services"]) body main figure.sv-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root:has(link[rel="canonical"]:is([href$="outsourcedhelpdeskservices.com/"],[href$="outsourcedhelpdeskservices.com"])) body main figure.rf-hero-photo,
+html:root:has(link[rel="canonical"][href$="outsourcedhelpdeskservices.com/services"]) body main figure.sv-hero-photo{border-bottom:0!important;padding-bottom:0!important}

@@ -1,3 +1,4 @@
+import SupportPlanning from "../SupportPlanning";
 import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import { Header, Footer, JsonLd } from "../../components";
@@ -180,7 +181,7 @@ function Aug17Article({ article, slug, title, excerpt }: { article: Aug17BlogArt
         </article>
         <EditorialToc family="Blog" published={AUG17_BLOG_PUBLICATION_DATE} updated={AUG17_BLOG_MODIFIED_DATE} publisher={site.brand} related={[{href:"/services/level-one-ticket-triage",label:"Level one ticket triage"},{href:"/services/helpdesk-quality-review",label:"Help desk quality review"}]} />
         </div>
-      </main>
+      <SupportPlanning /></main>
       <Footer hidePricing />
     </>
   );
@@ -380,7 +381,7 @@ function StrictArticle({ article, slug, published }: { article: PublisherArticle
         </article>
         <EditorialToc family="Blog" published={published} readingTime={article.minutes} publisher={site.brand} sourceCount={article.sources.length} related={article.relatedLinks.slice(0,3)} />
         </div>
-      </main>
+      <SupportPlanning /></main>
       <Footer hidePricing />
     </>
   );
@@ -482,7 +483,7 @@ function SheetArticle({ post, slug, published }: { post: typeof blogPosts[number
         </article>
         <EditorialToc items={tocItemsFromBody(body)} family="Blog" published={published} readingTime={post.minutes} publisher={site.brand} sourceCount={sources.length} />
       </div>
-    </main>
+    <SupportPlanning /></main>
     <Footer hidePricing />
   </>;
 }
@@ -525,7 +526,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
         </article>
         <EditorialToc items={tocItemsFromBody(body)} family="Blog" published={published} updated={updated} readingTime={post.minutes} publisher={site.brand} sourceCount={publicSources.length} related={[{href:"/services/level-one-ticket-triage",label:"Level one ticket triage"},{href:"/services/ticket-escalation-coordination",label:"Ticket escalation coordination"},{href:"/services/helpdesk-quality-review",label:"Help desk quality review"}]} />
         </div>
-      </main>
+      <SupportPlanning /></main>
       <Footer hidePricing />
     </>
   );
@@ -538,5 +539,5 @@ function DefaultArticle({ article, slug }: { article: typeof blogPosts[number]; 
   const articleSources = 'sources' in article && Array.isArray(article.sources) ? article.sources : [];
   const cta = 'cta' in article && article.cta && typeof article.cta === 'object' ? article.cta as { href: string; label: string } : undefined;
   const related = [{href:'/services/level-one-ticket-triage',label:'Level one ticket triage'},{href:'/services/helpdesk-quality-review',label:'Help desk quality review'}];
-  return <><Header hidePricing/><main className="section"><JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: article.title, description: article.excerpt, datePublished: published, dateModified: published, url, mainEntityOfPage: url, author: { "@type": "Organization", name: site.brand, url: baseUrl }, publisher: { "@type": "Organization", name: site.brand, url: baseUrl }, citation: articleSources.map((source) => source.url) }} /><div className="editorial-layout"><article className="container guide-article" data-editorial-content data-editorial-batch={published === '2026-10-07' ? '2026-10-07-blog' : '2026-08-23-blog'}><p className="eyebrow">Philippines staffing blog · <time dateTime={published}>{published ? formatPublicDate(published) : ''}</time></p><h1>{article.title}</h1><p className="lead">{article.excerpt}</p><img className="editorial-hero-image" src={blogHero('heroImage' in article ? article.heroImage : undefined)} alt={`${article.title} illustration`} width="1200" height="675" loading="eager" /><section className="article-section"><h2>Operational guidance</h2>{body.map((paragraph, index) => renderArticleText(paragraph,index))}</section>{articleSources.length ? <section className="article-section"><h2>Sources</h2><ul>{articleSources.map((source) => <li key={source.url}><a href={source.url} rel="noreferrer">{source.name}</a></li>)}</ul></section> : null}{cta ? <p><a className="btn primary" href={cta.href}>{cta.label}</a></p> : null}</article><EditorialToc items={tocItemsFromBody(body)} family="Blog" published={published} readingTime={article.minutes} publisher={site.brand} sourceCount={articleSources.length} related={related}/></div></main><Footer hidePricing/></>;
+  return <><Header hidePricing/><main className="section"><JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: article.title, description: article.excerpt, datePublished: published, dateModified: published, url, mainEntityOfPage: url, author: { "@type": "Organization", name: site.brand, url: baseUrl }, publisher: { "@type": "Organization", name: site.brand, url: baseUrl }, citation: articleSources.map((source) => source.url) }} /><div className="editorial-layout"><article className="container guide-article" data-editorial-content data-editorial-batch={published === '2026-10-07' ? '2026-10-07-blog' : '2026-08-23-blog'}><p className="eyebrow">Philippines staffing blog · <time dateTime={published}>{published ? formatPublicDate(published) : ''}</time></p><h1>{article.title}</h1><p className="lead">{article.excerpt}</p><img className="editorial-hero-image" src={blogHero('heroImage' in article ? article.heroImage : undefined)} alt={`${article.title} illustration`} width="1200" height="675" loading="eager" /><section className="article-section"><h2>Operational guidance</h2>{body.map((paragraph, index) => renderArticleText(paragraph,index))}</section>{articleSources.length ? <section className="article-section"><h2>Sources</h2><ul>{articleSources.map((source) => <li key={source.url}><a href={source.url} rel="noreferrer">{source.name}</a></li>)}</ul></section> : null}{cta ? <p><a className="btn primary" href={cta.href}>{cta.label}</a></p> : null}</article><EditorialToc items={tocItemsFromBody(body)} family="Blog" published={published} readingTime={article.minutes} publisher={site.brand} sourceCount={articleSources.length} related={related}/></div><SupportPlanning /></main><Footer hidePricing/></>;
 }

@@ -1,3 +1,4 @@
+import SupportPlanning from "../../SupportPlanning";
 import { notFound, redirect } from "next/navigation";
 import { Header, Footer } from "../../../components";
 import { blogPosts } from "../../../data";
@@ -50,7 +51,7 @@ export default async function BlogPage({
             ))}
           </nav>
         </div>
-      </main>
+      <SupportPlanning /></main>
       <Footer />
     </>
   );

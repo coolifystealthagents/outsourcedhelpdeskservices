@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return {};
   const canonical = `https://${site.domain.toLowerCase()}/blog/${post.slug}`;
   return {
-    title: post.metaTitle ?? post.title,
+    title: post.metaTitle ? { absolute: post.metaTitle } : post.title,
     description: post.excerpt,
     alternates: { canonical },
     openGraph: { title: post.title, description: post.excerpt, url: canonical, type: "article", images: [{ url: blogHero('heroImage' in post ? post.heroImage : undefined), width: 1200, height: 630, alt: post.title }] },

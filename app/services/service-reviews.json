@@ -1,0 +1,236 @@
+{
+  "account-access-support": {
+    "scenario": "A requester’s account is active but their new team workspace is unavailable.",
+    "evidence": "Verified request reference, workspace, and approval state",
+    "check": "Distinguish account status from the requested permission",
+    "owner": "Access owner"
+  },
+  "after-hours-customer-support-coverage": {
+    "scenario": "A case arrives near shift end and needs a weekday specialist.",
+    "evidence": "Timestamp, response already sent, and next update due",
+    "check": "Assign an overnight owner while the specialist is unavailable",
+    "owner": "Coverage lead"
+  },
+  "bilingual-customer-service-outsourcing": {
+    "scenario": "A translated response introduces a term absent from the approved policy.",
+    "evidence": "Original message, language, and glossary entry",
+    "check": "Approve the intended wording before responding",
+    "owner": "Bilingual quality reviewer"
+  },
+  "bug-report-documentation": {
+    "scenario": "Users on one device version report different results from the same screen.",
+    "evidence": "Expected result, affected environment, and redacted observations",
+    "check": "Confirm whether the symptoms belong in one investigation",
+    "owner": "Product support lead"
+  },
+  "chat-helpdesk-support": {
+    "scenario": "A chat disconnects before the last troubleshooting step is confirmed.",
+    "evidence": "Conversation ID, last completed check, and approved callback channel",
+    "check": "Resume from the correct point rather than restarting the case",
+    "owner": "Chat queue lead"
+  },
+  "custom-helpdesk-workflow-design": {
+    "scenario": "A proposed routing rule sends a sample ticket to an unstaffed queue.",
+    "evidence": "Trigger, test ticket, and default destination",
+    "check": "Approve the fallback before enabling the rule",
+    "owner": "Workflow owner"
+  },
+  "dedicated-offshore-help-desk-agents": {
+    "scenario": "A recurring issue consumes the same shift’s capacity every week.",
+    "evidence": "Time window, contact reason, and open obligations",
+    "check": "Decide whether to revise instructions or reserve additional capacity",
+    "owner": "Service desk manager"
+  },
+  "digital-employee-experience-support": {
+    "scenario": "Several users report a slowdown after a routine desktop update.",
+    "evidence": "Device cohort, rollout time, and symptom times",
+    "check": "Verify the operating pattern before adjusting the support plan",
+    "owner": "Employee technology owner"
+  },
+  "ecommerce-customer-helpdesk": {
+    "scenario": "A customer asks for a refund while the carrier is still investigating.",
+    "evidence": "Order ID, current shipment evidence, and outstanding customer commitment",
+    "check": "Determine who can issue an update or approve a remedy",
+    "owner": "Ecommerce support owner"
+  },
+  "email-helpdesk-support": {
+    "scenario": "Two forwarded messages create separate tickets for one request.",
+    "evidence": "Original message ID, both ticket references, and latest reply",
+    "check": "Confirm the lead ticket before closing the duplicate",
+    "owner": "Email queue owner"
+  },
+  "endpoint-device-management": {
+    "scenario": "A device inventory record remains assigned to a departed worker.",
+    "evidence": "Approved offboarding record, asset ID, and return status",
+    "check": "Confirm ownership and authorized device actions",
+    "owner": "Endpoint owner"
+  },
+  "helpdesk-quality-review": {
+    "scenario": "Reviewers classify the same customer response differently.",
+    "evidence": "Ticket sample, criterion, and reviewed response segment",
+    "check": "Agree on one interpretation before the next review batch",
+    "owner": "Quality lead"
+  },
+  "helpdesk-service-level-agreements": {
+    "scenario": "A ticket is reassigned while a response timer is already running.",
+    "evidence": "Original receipt, applicable queue hours, and first-response time",
+    "check": "Apply the agreed clock treatment across the transfer",
+    "owner": "Service owner"
+  },
+  "itsm-as-a-service": {
+    "scenario": "A routine service request exposes a recurring underlying incident.",
+    "evidence": "Linked incidents, requester impact, and next accountability",
+    "check": "Decide whether to create a separate problem record",
+    "owner": "Service management owner"
+  },
+  "jira-service-management-setup": {
+    "scenario": "A test request passes intake but reaches the wrong approval group.",
+    "evidence": "Request type, sample payload, and expected approval group",
+    "check": "Validate notification and routing before publishing the configuration",
+    "owner": "Jira administrator"
+  },
+  "knowledge-base-maintenance": {
+    "scenario": "An article still describes an option removed in the latest release.",
+    "evidence": "Article version, product release, and affected cross-links",
+    "check": "Approve a corrected procedure after validating it",
+    "owner": "Knowledge owner"
+  },
+  "l3-l4-escalation-support": {
+    "scenario": "The support desk reaches the end of approved troubleshooting.",
+    "evidence": "Affected version, collected observations, and customer update due",
+    "check": "Accept the referral and assign an investigation owner",
+    "owner": "Engineering triage lead"
+  },
+  "level-one-ticket-triage": {
+    "scenario": "Two symptoms arrive in one ticket but require separate owners.",
+    "evidence": "Parent request, distinct symptoms, and approved severity criteria",
+    "check": "Route each work item and retain a single communication owner",
+    "owner": "Triage lead"
+  },
+  "managed-vpn-support-services": {
+    "scenario": "A user can authenticate but cannot reach an approved application.",
+    "evidence": "Device type, connection time, and client-approved connectivity checks",
+    "check": "Determine whether the problem belongs to connectivity or application support",
+    "owner": "Network support owner"
+  },
+  "microsoft-365-user-support": {
+    "scenario": "A mailbox issue affects one shared calendar but personal calendars work.",
+    "evidence": "Affected mailbox, permissions request, and time of onset",
+    "check": "Verify whether membership or application support owns the issue",
+    "owner": "Microsoft 365 owner"
+  },
+  "mobile-app-support-services": {
+    "scenario": "A support case appears only after resuming the app from the background.",
+    "evidence": "Device and app versions, observed behavior, and user impact",
+    "check": "Reproduce the symptom in an approved test environment",
+    "owner": "Mobile support lead"
+  },
+  "msp-helpdesk-onboarding": {
+    "scenario": "A new customer has its own escalation rules for a critical queue.",
+    "evidence": "Customer account, support hours, and verified escalation list",
+    "check": "Confirm routing through an authorized walkthrough",
+    "owner": "Managed service owner"
+  },
+  "multi-tier-technical-support-outsourcing": {
+    "scenario": "A ticket returns from a specialist with one step still unverified.",
+    "evidence": "Tier history, missing check, and named next owner",
+    "check": "Confirm responsibility for the next technical and customer-facing actions",
+    "owner": "Support lead"
+  },
+  "outsourced-helpdesk-for-cybersecurity-incident-triage": {
+    "scenario": "An employee reports an unexpected sign-in notification.",
+    "evidence": "Report time, approved incident reference, and recorded business impact",
+    "check": "Transfer the case through the designated security escalation channel",
+    "owner": "Incident response owner"
+  },
+  "outsourced-helpdesk-ticket-backlog-cleanup-services": {
+    "scenario": "A backlog contains resolved tickets awaiting acknowledgments alongside active incidents.",
+    "evidence": "Opening count, current states, and required closure evidence",
+    "check": "Review any proposed closure before the old queue is cleared",
+    "owner": "Help desk supervisor"
+  },
+  "outsourced-helpdesk-vendor-ticket-follow-up-services": {
+    "scenario": "A vendor updates its ticket without explaining the customer impact.",
+    "evidence": "Vendor case ID, last confirmed action, and next promised update",
+    "check": "Decide whether an escalation to the vendor manager is needed",
+    "owner": "Vendor support owner"
+  },
+  "outsourced-phone-customer-support": {
+    "scenario": "A caller cannot complete a live transfer during a busy shift.",
+    "evidence": "Transfer attempt, authorized callback details, and receiving queue",
+    "check": "Confirm the receiving team accepted callback ownership",
+    "owner": "Phone support lead"
+  },
+  "outsourced-remote-desktop-support-coordination-services": {
+    "scenario": "A technician appointment moves and the user’s availability has changed.",
+    "evidence": "Authorized request, approved session window, and confirmation record",
+    "check": "Verify consent and timing with designated staff before the session",
+    "owner": "Remote support coordinator"
+  },
+  "password-reset-and-account-creation-support": {
+    "scenario": "A new starter’s account request arrives without its approval reference.",
+    "evidence": "Approved request ID, account type, and verification state",
+    "check": "Resolve the approval gap before provisioning or recovery",
+    "owner": "Identity administrator"
+  },
+  "password-reset-coordination": {
+    "scenario": "A password reset request arrives outside the approved verification channel.",
+    "evidence": "Case ID, requested account type, and verified channel status",
+    "check": "Assign the approved recovery path without exposing credentials",
+    "owner": "Identity support lead"
+  },
+  "proactive-user-assistance": {
+    "scenario": "A planned software change is likely to trigger repeated support questions.",
+    "evidence": "Rollout window, user segment, and approved assistance text",
+    "check": "Confirm which instructions should go to the affected users",
+    "owner": "End-user support owner"
+  },
+  "root-cause-analysis-and-problem-management": {
+    "scenario": "Several unrelated teams report one recurring interruption.",
+    "evidence": "Incident references, shared timing, and impact boundaries",
+    "check": "Confirm the investigation scope and proposed verification plan",
+    "owner": "Problem manager"
+  },
+  "saas-user-support": {
+    "scenario": "A feature stops working for one role after a configuration change.",
+    "evidence": "Affected roles, change reference, and approved test account",
+    "check": "Identify which owner should review entitlement or product behavior",
+    "owner": "Application owner"
+  },
+  "scalable-helpdesk-capacity": {
+    "scenario": "A seasonal volume increase overlaps with training time.",
+    "evidence": "Forecast window, queue mix, and scheduled staffing",
+    "check": "Choose the staffing change while preserving escalation coverage",
+    "owner": "Capacity planner"
+  },
+  "slack-and-teams-it-helpdesk": {
+    "scenario": "A request in a shared channel contains details better handled privately.",
+    "evidence": "Permitted case reference, authorized direct channel, and transfer status",
+    "check": "Route sensitive details into the approved ticketing process",
+    "owner": "Collaboration support lead"
+  },
+  "social-media-customer-support-outsourcing": {
+    "scenario": "A public reply describes an individual order issue.",
+    "evidence": "Public thread link, approved private follow-up channel, and open question",
+    "check": "Confirm what can be said publicly before replying",
+    "owner": "Social support owner"
+  },
+  "support-queue-reporting": {
+    "scenario": "Several tickets changed queues just before the reporting cutoff.",
+    "evidence": "Original receipt, final queue, and status at cutoff",
+    "check": "Use consistent attribution and show any open transfers",
+    "owner": "Reporting owner"
+  },
+  "ticket-escalation-coordination": {
+    "scenario": "A critical case is routed correctly but nobody confirms receipt.",
+    "evidence": "Escalation timestamp, priority reason, and acknowledgment state",
+    "check": "Confirm the receiving owner and next customer update",
+    "owner": "Escalation lead"
+  },
+  "white-label-help-desk-support": {
+    "scenario": "A technician needs to discuss a customer-specific procedure using a partner brand.",
+    "evidence": "Brand instructions, approved channel, and applicable support scope",
+    "check": "Verify the authorized language and escalation owner",
+    "owner": "Partner service manager"
+  }
+}

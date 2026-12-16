@@ -47,7 +47,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const brief = serviceBriefs[slug];
   if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
   }
 
   const service = services.find((item) => item.slug === slug);

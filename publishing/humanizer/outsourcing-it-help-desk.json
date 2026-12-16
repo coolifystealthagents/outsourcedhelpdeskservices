@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/outsourcing-it-help-desk.before.md",
-  "before_sha256": "9d75565c8c79dc1b99bb1ca300f7b5efd2c79c7c3d8e29d916fe09c7dfd73bef",
+  "before_sha256": "282d71f677657c03439077cfad552cb0d7d74e5501c78724dd23d104ca58ae06",
   "audit_path": "publishing/humanizer/outsourcing-it-help-desk.audit.md",
-  "final_sha256": "282d71f677657c03439077cfad552cb0d7d74e5501c78724dd23d104ca58ae06",
+  "final_sha256": "e188d8bd3c883888ebfa899657a554af91a6312935eb644efcf9147d6f20e887",
   "passes": [
     "humanize",
     "audit",

@@ -1,11 +1,13 @@
-import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import ScopeExample from "../ScopeExample";
+import { MappedServiceBrief } from "../published-service-catalog";
+import { briefContent } from "../brief-content";
 import { publishedServiceMetadata, publishedServiceSlugs, serviceBriefs } from "../published-service-data";
 import refreshContent from '../../_refresh/content.json';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Header, Footer, JsonLd } from '../../components';
 import { services, site } from '../../data';
-import { serviceContent } from './service-content';
+import { serviceContent, type ServiceContent } from './service-content';
 import './service-detail.css';
 
 const base = `https://${String(site.domain).toLowerCase()}`;
@@ -46,24 +48,37 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const brief = serviceBriefs[slug];
-  if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
-  }
+  const mapped = brief && !brief.existing ? briefContent(slug, brief) : undefined;
+  const published = mapped ? brief : undefined;
+  const relatedSlugs = services.filter((item) => item.slug !== slug).slice(0, 3).map(({ slug }) => slug);
 
-  const service = services.find((item) => item.slug === slug);
-  const content = serviceContent[slug];
-  if (!service || !content) notFound();
-  const photo = refreshContent.services.find((item) => item.slug === slug);
-  if (!photo) notFound();
+  const service = published ?? services.find((item) => item.slug === slug);
+  const content: ServiceContent | undefined = published && mapped ? {
+    audience: published.intro,
+    problem: published.description,
+    scope: mapped.scope,
+    inputs: [{ title: "A representative work sample", body: published.start }],
+    workflow: mapped.steps,
+    deliverables: [published.deliverable],
+    boundaries: published.owner,
+    quality: ["Agree on source guidance and the acceptance criteria before expanding queue coverage."],
+    examples: mapped.examples.map(({ title, situation, approach }) => ({ title, body: approach ? `${situation} ${approach}` : situation })),
+    faqs: mapped.faqs.map(({ question, answer }) => [question, answer]),
+    decision: published.start,
+    related: relatedSlugs,
+  } : serviceContent[slug];
+  const photo = published ? { image: published.photo, imageAlt: published.alt, summary: published.deliverable }
+    : refreshContent.services.find((item) => item.slug === slug);
+  if (!service || !content || !photo) notFound();
 
   const related = content.related
     .map((relatedSlug) => services.find((item) => item.slug === relatedSlug))
     .filter((item): item is (typeof services)[number] => Boolean(item));
-  const url = `${base}/services/${service.slug}`;
+  const url = `${base}/services/${slug}`;
 
   return <>
     <Header />
-    <main id="main-content" className="service-page helpdesk-detail">
+    <main id="main-content" className="service-page helpdesk-detail" data-native-service-layout={published ? "true" : undefined}>
       <JsonLd data={{
         '@context': 'https://schema.org',
         '@type': 'Service',
@@ -78,7 +93,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <div>
             <a className="helpdesk-back" href="/services">&larr; All services</a>
             <p className="eyebrow">Managed help desk operation</p>
-            <h1>{service.title}</h1>
+            <h1 style={published ? { fontSize: "clamp(1.75rem, 3.65vw, 3.5rem)", overflowWrap: "anywhere" } : undefined}>{mapped?.title ?? service.title}</h1>
             <p className="lead">{photo.summary}</p>
             <p>{content.audience}</p>
             <a className="btn primary" href="/contact-us">Discuss this service</a>
@@ -160,7 +175,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <p>Bring representative work, source guidance, access limits, exception owners, and review criteria. We can use them to shape a staffing and handoff brief without assuming authority your team has not delegated.</p>
         <a className="btn primary" href="/contact-us">Build the operating brief</a>
       </section>
-    <MappedServiceBrief slug={slug} /></main>
+    {published ? <ScopeExample id={published.title} /> : <MappedServiceBrief slug={slug} />}</main>
     <Footer />
   </>;
 }

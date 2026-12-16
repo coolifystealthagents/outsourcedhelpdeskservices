@@ -13,4 +13,6 @@ export default function RootLayout({children}:{children:React.ReactNode}){return
           data-website-id="dc_10kqp8z932di3s"
           data-domain="outsourcedhelpdeskservices.com"
           strategy="afterInteractive"
-        /></body></html>}
+        /><PostCoverAssets /></body></html>}
+
+import PostCoverAssets from "./PostCoverAssets";

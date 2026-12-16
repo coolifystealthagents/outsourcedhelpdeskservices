@@ -30,8 +30,10 @@ export const services = [
   { slug: "support-queue-reporting", title: "Support Queue Reporting", desc: "Filipino helpdesk specialists can handle support queue reporting with documented workflows, approval limits, and owner review." },
 ] as const;
 
-type HelpdeskBlogPost = { slug: string; title: string; excerpt: string; minutes: number; heroImage?: string; published?: string; updated?: string; body?: readonly string[]; contextualLink?: { after: number; lead: string; href: string; label: string } };
-export const blogPosts: HelpdeskBlogPost[] = [];
+import { december15BlogArticles } from './dec15-batch';
+
+type HelpdeskBlogPost = { slug: string; title: string; metaTitle?: string; excerpt: string; minutes: number; heroImage?: string; published?: string; updated?: string; body?: readonly string[]; sources?: readonly { name: string; url: string }[]; cta?: { href: string; label: string }; sheet?: boolean; contextualLink?: { after: number; lead: string; href: string; label: string } };
+export const blogPosts: HelpdeskBlogPost[] = [...(december15BlogArticles as unknown as HelpdeskBlogPost[])];
 
 export const blogDetails = {};
 

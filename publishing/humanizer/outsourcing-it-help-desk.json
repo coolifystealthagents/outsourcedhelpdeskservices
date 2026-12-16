@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-it-help-desk.before.md",
+  "before_sha256": "9d75565c8c79dc1b99bb1ca300f7b5efd2c79c7c3d8e29d916fe09c7dfd73bef",
+  "audit_path": "publishing/humanizer/outsourcing-it-help-desk.audit.md",
+  "final_sha256": "282d71f677657c03439077cfad552cb0d7d74e5501c78724dd23d104ca58ae06",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing IT Help Desk",
+    "Definition and scope of IT help desk outsourcing",
+    "Benefits of outsourcing IT help desk functions",
+    "Differences between help desk outsourcing and tech support",
+    "Key considerations when choosing an outsourcing partner",
+    "Illustrative example: in-house vs. outsourced help desk",
+    "Common challenges and how to address them",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

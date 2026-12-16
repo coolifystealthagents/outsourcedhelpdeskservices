@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return {};
   const canonical = `https://${site.domain.toLowerCase()}/blog/${post.slug}`;
   return {
-    title: post.title,
+    title: post.metaTitle ?? post.title,
     description: post.excerpt,
     alternates: { canonical },
     openGraph: { title: post.title, description: post.excerpt, url: canonical, type: "article", images: [{ url: blogHero('heroImage' in post ? post.heroImage : undefined), width: 1200, height: 630, alt: post.title }] },
@@ -39,14 +39,46 @@ const tocItemsFromBody = (body: readonly string[]) => body.reduce<{ id: string; 
   return acc;
 }, []);
 
+const renderInline = (text: string, keyPrefix: string) => {
+  const parts = text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g);
+  return parts.map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/);
+    if (match) return <a key={`${keyPrefix}-link-${index}`} href={match[2]} rel="noreferrer">{match[1]}</a>;
+    return <Fragment key={`${keyPrefix}-text-${index}`}>{part}</Fragment>;
+  });
+};
+
+const sheetTableRow = (line: string) => line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim());
+const sheetTableDivider = (cells: string[]) => cells.length > 0 && cells.every((cell) => /^:?-{3,}:?$/.test(cell));
+
+function renderArticleBlock(block: string, key: string | number) {
+  const clean = sanitizeEditorialText(block).trim();
+  if (!clean) return null;
+  if (clean.startsWith('### ')) return <h3 key={key} id={tocId(clean.slice(4))}>{clean.slice(4)}</h3>;
+  if (clean.startsWith('## ')) return <h2 key={key} id={tocId(clean.slice(3))}>{clean.slice(3)}</h2>;
+  const lines = clean.split('\n').map((line) => line.trim()).filter(Boolean);
+  if (lines.length >= 2 && lines.every((line) => line.startsWith('|') && line.endsWith('|'))) {
+    const rows = lines.map(sheetTableRow);
+    const header = rows[0];
+    const bodyRows = rows.slice(1).filter((cells) => !sheetTableDivider(cells));
+    return <div className="sheet-table-wrap" key={key}>
+      <table>
+        <thead><tr>{header.map((cell, index) => <th scope="col" key={index}>{cell}</th>)}</tr></thead>
+        <tbody>{bodyRows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cellIndex}>{cell}</th> : <td key={cellIndex}>{cell}</td>)}</tr>)}</tbody>
+      </table>
+    </div>;
+  }
+  if (lines.every((line) => /^[-*] /.test(line))) {
+    return <ul key={key}>{lines.map((line, index) => <li key={index}>{renderInline(line.slice(2), `${key}-li-${index}`)}</li>)}</ul>;
+  }
+  return <p key={key}>{renderInline(lines.join(' '), `${key}-p`)}</p>;
+}
+
 function renderArticleText(text: string, key: string | number) {
   const clean = sanitizeEditorialText(text);
-  const blocks = clean.trim().split(/\n{2,}/);
-  const head = blocks[0].trim();
-  const rest = blocks.slice(1).map((item) => item.trim()).filter(Boolean);
-  if (head.startsWith('### ')) return <Fragment key={key}><h3 id={tocId(head.slice(4))}>{head.slice(4)}</h3>{rest.map((item, index) => <p key={index}>{item}</p>)}</Fragment>;
-  if (head.startsWith('## ')) return <Fragment key={key}><h2 id={tocId(head.slice(3))}>{head.slice(3)}</h2>{rest.map((item, index) => <p key={index}>{item}</p>)}</Fragment>;
-  return <p key={key}>{clean}</p>;
+  const blocks = clean.trim().split(/\n{2,}/).map((item) => item.trim()).filter(Boolean);
+  if (blocks.length === 1) return renderArticleBlock(blocks[0], key);
+  return <Fragment key={key}>{blocks.map((block, index) => <Fragment key={`${key}-${index}`}>{renderArticleBlock(block, `${key}-${index}`)}</Fragment>)}</Fragment>;
 }
 
 type StrictSlug = keyof typeof publisherArticles;
@@ -354,6 +386,107 @@ function StrictArticle({ article, slug, published }: { article: PublisherArticle
   );
 }
 
+const sheetBanners = [
+  {
+    eyebrow: 'Scope the work first',
+    title: 'Turn ticket triage and reset checks into a clear task lane',
+    body: 'We can help you define a Philippines-based help desk scope while your team keeps security exceptions, privileged access, and incident decisions.',
+    label: 'Map the task lane',
+    href: '/contact-us',
+  },
+  {
+    eyebrow: 'Handoff check',
+    title: 'Set the review line for ticket triage and escalations',
+    body: 'Agree on what the desk can close, what it must send back, and who reviews a sample of real tickets each week.',
+    label: 'Request a handoff check',
+    href: '/contact-us',
+  },
+  {
+    eyebrow: 'Before candidate matching',
+    title: 'Write a practical help desk support brief',
+    body: 'Name the tools, examples, and review owner for ticket triage, password-reset checks, and escalation notes.',
+    label: 'Review my role brief',
+    href: '/contact-us',
+  },
+] as const;
+
+function SheetBanner({ index }: { index: number }) {
+  const banner = sheetBanners[index];
+  return <aside className={`article-banner article-banner-${index + 1} sheet-body-banner`} data-article-banner={index + 1} aria-label={`Help desk planning offer: ${banner.title}`}>
+    <div>
+      <p className="eyebrow">{banner.eyebrow}</p>
+      <strong className="sheet-banner-title">{banner.title}</strong>
+      <p>{banner.body}</p>
+    </div>
+    <a className="article-cta-button" data-banner-cta="true" href={banner.href}>{banner.label}</a>
+  </aside>;
+}
+
+function SheetArticle({ post, slug, published }: { post: typeof blogPosts[number]; slug: string; published: string }) {
+  const url = `${baseUrl}/blog/${slug}`;
+  const body = 'body' in post && Array.isArray(post.body) ? post.body : [];
+  const sources = 'sources' in post && Array.isArray(post.sources) ? post.sources : [];
+  const heroImage = 'heroImage' in post && typeof post.heroImage === 'string' ? post.heroImage : '/images/december-15/outsourcedhelpdeskservices-outsourcing-it-help-desk.webp';
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.excerpt,
+        datePublished: published,
+        dateModified: published,
+        url,
+        mainEntityOfPage: url,
+        author: { "@type": "Organization", name: site.brand, url: baseUrl },
+        publisher: { "@type": "Organization", name: site.brand, url: baseUrl },
+        citation: sources.map((source) => source.url),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: baseUrl },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${baseUrl}/blog` },
+          { "@type": "ListItem", position: 3, name: post.title, item: url },
+        ],
+      },
+    ],
+  };
+  const middleIndex = Math.floor(body.length / 2);
+  const content: React.ReactNode[] = [];
+  body.forEach((block, index) => {
+    content.push(<Fragment key={`sheet-block-${index}`}>{renderArticleText(block, `sheet-block-${index}`)}</Fragment>);
+    if (index === 0) content.push(<SheetBanner key="sheet-banner-top" index={0} />);
+    if (index === middleIndex) content.push(<SheetBanner key="sheet-banner-middle" index={1} />);
+  });
+  content.push(<SheetBanner key="sheet-banner-bottom" index={2} />);
+  return <>
+    <Header hidePricing />
+    <main className="section sheet-article-page">
+      <JsonLd data={schema} />
+      <div className="editorial-layout">
+        <article className="container guide-article sheet-article">
+          <header className="sheet-article-hero">
+            <div className="sheet-article-hero-copy">
+              <p className="eyebrow">Philippines staffing blog · <time dateTime={published}>{`Published ${formatPublicDate(published)}`}</time></p>
+              <h1>{post.title}</h1>
+              <p className="lead">{post.excerpt}</p>
+            </div>
+            <img className="sheet-article-hero-image" src={heroImage} alt={`${post.title} help desk team illustration`} width="1200" height="630" loading="eager" />
+          </header>
+          <div className="article-body" data-editorial-content="true">{content}</div>
+          {sources.length ? <section className="sheet-article-references" aria-labelledby="article-references-heading">
+            <h2 id="article-references-heading">References</h2>
+            <ul>{sources.map((source) => <li key={source.url}><a href={source.url} rel="noreferrer">{source.name}</a></li>)}</ul>
+          </section> : null}
+        </article>
+        <EditorialToc items={tocItemsFromBody(body)} family="Blog" published={published} readingTime={post.minutes} publisher={site.brand} sourceCount={sources.length} />
+      </div>
+    </main>
+    <Footer hidePricing />
+  </>;
+}
+
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = blogPosts.find((item) => item.slug === slug);
@@ -361,6 +494,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   if (isAug17BlogSlug(slug)) return <Aug17Article article={aug17BlogArticles[slug]} slug={slug} title={post.title} excerpt={post.excerpt} />;
   if (isAug23BlogSlug(slug)) return <DefaultArticle article={post} slug={slug} />;
   if (isStrictSlug(slug)) return <StrictArticle article={publisherArticles[slug]} slug={slug} published={'published' in post && typeof post.published === 'string' ? post.published : '2026-08-10'} />;
+  if (post.sheet) return <SheetArticle post={post} slug={slug} published={post.published ?? '2026-12-15'} />;
 
   const url = `${baseUrl}/blog/${post.slug}`;
   const published: string | undefined = 'published' in post && typeof post.published === 'string' ? post.published : undefined;

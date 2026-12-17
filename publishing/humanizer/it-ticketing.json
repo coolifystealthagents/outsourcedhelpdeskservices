@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/it-ticketing.before.md",
+  "before_sha256": "0d2c7b186871a1eed883275ce5b1e2a19c49b7f8bb6015140991ab2e8f27366b",
+  "audit_path": "publishing/humanizer/it-ticketing.audit.md",
+  "final_sha256": "111007f174b13b46a310599777bd8c93735dc77426d1cb856a0d50c9d4bea012",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "IT ticketing",
+    "Overview of IT ticketing systems and their purpose",
+    "Top help desk software and ticketing platforms",
+    "1. Zendesk",
+    "2. Freshdesk",
+    "3. Jira Service Management",
+    "4. HubSpot Service Hub",
+    "5. Zoho Desk",
+    "6. Intercom",
+    "7. Help Scout",
+    "8. LiveAgent",
+    "9. ManageEngine ServiceDesk Plus",
+    "10. SysAid",
+    "Key features to look for in ticketing systems",
+    "Benefits of effective ticket management",
+    "Trends and innovations in ticketing technology",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

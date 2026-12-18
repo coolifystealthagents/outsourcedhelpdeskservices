@@ -1,0 +1,1016 @@
+{
+  "account-access-support": {
+    "heading": "Make access requests ready for an authorized decision.",
+    "overview": "Account access support keeps identity, requested application, business reason and permission status together. It is particularly useful when departments use similar account names or separate approval chains. The support specialist can prepare and track the request, while the system owner decides whether access is appropriate and confirms the approved change.",
+    "tasks": [
+      "Collect the requester, account reference, requested resource and sponsor; pause incomplete or conflicting records.",
+      "Maintain the approval queue and link each authorization to the corresponding system ticket.",
+      "Confirm the authorized administrator's reported outcome and flag access that remains pending or expires soon."
+    ],
+    "benefit": "Requests forwarded without a sponsor can delay onboarding; an explicit approval register keeps the responsible owner visible.",
+    "audiences": [
+      "IT service desks",
+      "HR onboarding teams",
+      "managed service providers"
+    ],
+    "tools": [
+      "Authorized identity-management system",
+      "service desk tickets",
+      "access owner directory"
+    ],
+    "faq": [
+      "Can an assistant approve a permission change?",
+      "The assistant may collect and track the request according to the written procedure. The system owner authorizes privileges, verifies identity exceptions and confirms the outcome."
+    ],
+    "packet": "The request record should identify the system, requested role, approving owner and related provisioning ticket. Include the current decision and any missing authorization.",
+    "check": "Check that the identity and account reference match. Confirm the system owner's recorded approval before treating the request as ready."
+  },
+  "after-hours-customer-support-coverage": {
+    "heading": "Keep overnight requests connected to the next shift.",
+    "overview": "After-hours coverage gives a business a defined way to receive issues outside its usual operating window. A specialist follows the approved coverage plan, acknowledges supported requests and records what happened for the next team. Time-sensitive or consequential cases follow the agreed on-call path, with promises limited to what the responsible owner approves.",
+    "tasks": [
+      "Check the after-hours schedule, supported channels and current contact directory at shift start.",
+      "Capture incoming issues, impact details and the next available response owner using current playbooks.",
+      "Prepare a handover showing unresolved cases, approved escalations and expected follow-up times."
+    ],
+    "benefit": "Overnight messages can disappear into separate inboxes; a shift-end record gives the daytime team one actionable queue.",
+    "audiences": [
+      "Ecommerce stores",
+      "B2B subscription services",
+      "distributed support operations"
+    ],
+    "tools": [
+      "Shared inbox",
+      "help desk platform",
+      "on-call roster and handoff log"
+    ],
+    "faq": [
+      "Does this imply around-the-clock resolution?",
+      "Scope the actual coverage hours and escalation authority at intake. A qualified owner handles decisions or troubleshooting beyond the released procedures."
+    ],
+    "packet": "Provide a shift handover with ticket identifiers, urgency evidence, the on-call contact used and next expected customer update. Separate accepted transfers from pending callbacks.",
+    "check": "Review a sample of overnight cases against the released coverage window and escalation criteria. Confirm which owner accepted each unresolved case."
+  },
+  "bilingual-customer-service-outsourcing": {
+    "heading": "Maintain useful context across supported languages.",
+    "overview": "Bilingual support helps customers communicate in an agreed language while keeping case facts and approved answers consistent. The team establishes which queues, languages, terms and review routes are in scope. The specialist can handle released responses and capture the customer's original wording when a translation or sensitive interpretation needs review.",
+    "tasks": [
+      "Record the customer's preferred language and the approved support channel in the ticket.",
+      "Use the current language-specific response guide and retain the original wording of unfamiliar terms.",
+      "Route contractual, technical or nuanced translation questions to the appropriate reviewer with both versions."
+    ],
+    "benefit": "Inconsistent translations can create different expectations; reviewed language guides and source-linked records make follow-through easier.",
+    "audiences": [
+      "International ecommerce",
+      "multilingual SaaS teams",
+      "distributed customer operations"
+    ],
+    "tools": [
+      "Multilingual help desk queues",
+      "approved glossary",
+      "templates and translation review workflow"
+    ],
+    "faq": [
+      "Can you guarantee a particular language coverage schedule?",
+      "Agree the language proficiency, staffing windows and review procedure during intake. Confirm the assigned team's availability before relying on coverage."
+    ],
+    "packet": "Include the source conversation, chosen language, approved response version and any wording referred for translation review. Keep the response owner visible.",
+    "check": "Sample whether approved terms retain their meaning in the response. Flag complex or ambiguous language for the named reviewer."
+  },
+  "bug-report-documentation": {
+    "heading": "Turn scattered symptoms into engineering-ready reports.",
+    "overview": "Bug report documentation helps product and support teams capture what a user experienced and what evidence is available. It keeps observed behavior, expected behavior and reproduction context distinct so engineers can assess the report. A documented handoff also preserves the customer update path while technical diagnosis remains with the product owner.",
+    "tasks": [
+      "Capture the device, app version, time, affected account and reported behavior using authorized sources.",
+      "Record permitted reproduction steps and redacted evidence, labeling inconsistent or unverified information.",
+      "Link related reports and assign the engineering review owner, including the next client update."
+    ],
+    "benefit": "Incomplete reports lead to repeated questions; a reproducible evidence packet lets the technical reviewer begin with useful context.",
+    "audiences": [
+      "SaaS support teams",
+      "mobile app companies",
+      "internal product teams"
+    ],
+    "tools": [
+      "Jira or Linear",
+      "approved device/version fields",
+      "redacted screenshots and ticket references"
+    ],
+    "faq": [
+      "Can the assistant declare that a bug is fixed?",
+      "The assistant can record the engineer's approved status and validation evidence. The engineering owner confirms the fix and any release decision."
+    ],
+    "packet": "A useful bug packet includes the reported and expected behavior, affected version, permitted evidence, reproduction context and engineering ticket reference.",
+    "check": "Check that observed facts and attempted reproduction steps are distinguishable. Verify that protected information is removed from shared evidence."
+  },
+  "chat-helpdesk-support": {
+    "heading": "Give every chat a usable handoff record.",
+    "overview": "Chat support handles routine questions and intake through the business's approved conversational channels. A specialist needs access to current guidance and a clear way to move a complex conversation into a ticket. The goal is a consistent acknowledgment, answer or handoff that preserves context, even when the first responder cannot complete the task.",
+    "tasks": [
+      "Review the current chat queue and confirm the authorized conversation scope.",
+      "Answer routine questions from reviewed guidance, collecting only the fields needed to proceed.",
+      "Create or update the case with the conversation reference, unresolved request and receiving owner."
+    ],
+    "benefit": "A chat that ends without a ticket can lose unresolved work; linking the source transcript preserves the next action.",
+    "audiences": [
+      "SaaS support",
+      "ecommerce teams",
+      "internal IT support desks"
+    ],
+    "tools": [
+      "Zendesk",
+      "Intercom or approved chat tools",
+      "help desk ticketing",
+      "knowledge guides"
+    ],
+    "faq": [
+      "Can chat agents troubleshoot every technical issue?",
+      "They handle the authorized first-response steps and route deeper or uncertain technical work to the designated technician."
+    ],
+    "packet": "Return the chat reference, supported response or remaining question, linked ticket and next owner. Record whether the user accepted the guidance.",
+    "check": "Check that unresolved chat requests have a case destination. Review a sample of answers against the current knowledge article."
+  },
+  "custom-helpdesk-workflow-design": {
+    "heading": "Build a workflow around real queue decisions.",
+    "overview": "Helpdesk workflow design maps how tickets enter, change state, move across queues and reach an accepted closure. The specialist can document current behavior and prepare proposed routing tests with the team. Policy changes and production configuration remain with authorized platform and service owners.",
+    "tasks": [
+      "Map request types, required fields, queues and accepted transition rules from representative tickets.",
+      "Prepare a proposed workflow and exception cases, including duplicate or misrouted tickets.",
+      "Document approved test results and hand off outstanding configuration decisions to the administrator."
+    ],
+    "benefit": "Informal state changes hide ownership; a reviewed workflow map helps teams understand when and why a ticket moves.",
+    "audiences": [
+      "Growing IT desks",
+      "customer support operations",
+      "MSPs standardizing intake"
+    ],
+    "tools": [
+      "Service desk workflow tools",
+      "state diagrams",
+      "test environment and configuration checklist"
+    ],
+    "faq": [
+      "Can the specialist publish new automation rules directly?",
+      "The specialist can prepare proposals and test evidence. Production changes require the platform owner's authorization and release process."
+    ],
+    "packet": "Deliver an annotated state map, queue and field requirements, exception examples and the approved test matrix. Track configuration questions separately from released changes.",
+    "check": "Test entry, routing and closure transitions in the approved environment. Document differences for the platform owner before rollout."
+  },
+  "dedicated-offshore-help-desk-agents": {
+    "heading": "Turn dedicated support coverage into a defined role.",
+    "overview": "A dedicated help desk arrangement works best when queues, operating hours and permissions are clear before agents enter the live workflow. Staffing can support a recurring worklist, approved playbooks and a structured review cadence. Match the responsibilities to actual ticket complexity and language requirements during intake.",
+    "tasks": [
+      "Define queue responsibilities, work windows and supported issue categories with the service owner.",
+      "Prepare a representative practice queue, access checklist and escalation contacts for supervised onboarding.",
+      "Keep a review log of accepted work, coaching needs and issues outside the agreed role."
+    ],
+    "benefit": "Adding people without clear instructions creates uneven outcomes; supervised practice and a defined queue give managers a reviewable start.",
+    "audiences": [
+      "Managed service providers",
+      "growing SaaS support teams",
+      "internal IT operations"
+    ],
+    "tools": [
+      "Ticketing platform",
+      "approved knowledge base",
+      "schedule and quality-review worklist"
+    ],
+    "faq": [
+      "Can dedicated coverage expand over time?",
+      "Review the accepted output, workload and staffing availability together. Expand only after agreeing on the next scope and review capacity."
+    ],
+    "packet": "The ramp record can include assigned queues, training examples, granted permissions, supervised practice outcomes and remaining readiness questions.",
+    "check": "Review accepted sample tickets before expanding live work. Compare the assigned permissions with the role's approved responsibilities."
+  },
+  "digital-employee-experience-support": {
+    "heading": "Organize employee friction into reviewable patterns.",
+    "overview": "Digital employee experience support helps an internal service desk connect employee-reported issues with the platform, device or process involved. The team can capture representative reports, identify repeated themes and route questions to the responsible service owner. The specialist preserves source evidence and avoids inferring the cause from isolated reports.",
+    "tasks": [
+      "Record the affected workflow, device context, recurring symptoms and the user's stated impact.",
+      "Group reports against approved categories and link representative tickets without collapsing distinct incidents.",
+      "Prepare a review brief identifying unresolved issues and the owners who can investigate improvement opportunities."
+    ],
+    "benefit": "Scattered employee complaints obscure recurring friction; consistent issue records help platform owners choose what to examine.",
+    "audiences": [
+      "Distributed workforces",
+      "IT experience teams",
+      "internal service desks"
+    ],
+    "tools": [
+      "Employee service desk",
+      "approved experience dashboards",
+      "feedback and issue registers"
+    ],
+    "faq": [
+      "Does this service measure employee performance?",
+      "It supports service and workflow issue records within the approved scope. Workforce performance decisions remain with the authorized organization."
+    ],
+    "packet": "Provide a report linking affected employee workflows, representative ticket references, observed symptoms, impact and the platform review owner.",
+    "check": "Check the source and reporting period for each recurring pattern. Keep unsupported cause hypotheses clearly marked for technical review."
+  },
+  "ecommerce-customer-helpdesk": {
+    "heading": "Keep order questions tied to the correct retail record.",
+    "overview": "Retail help desk support coordinates everyday customer questions about orders, delivery status, products and approved return procedures. The specialist uses current commerce and fulfillment records to provide authorized updates and track exceptions. Pricing adjustments, refunds and commitments stay with the designated retail owner.",
+    "tasks": [
+      "Match the customer and order under the approved verification process before sharing status details.",
+      "Respond using current fulfillment, product or returns guidance and record the customer's actual request.",
+      "Route missing parcels, disputed charges and exceptions with the order reference, evidence and expected follow-up."
+    ],
+    "benefit": "Unlinked messages can create inconsistent order updates; a central case record helps support and fulfillment work from the same facts.",
+    "audiences": [
+      "Online stores",
+      "marketplace sellers",
+      "retail support operations"
+    ],
+    "tools": [
+      "Shopify or approved commerce platform",
+      "CRM",
+      "ticketing and fulfillment records"
+    ],
+    "faq": [
+      "Can the help desk issue refunds?",
+      "Follow the merchant's documented policy and approval process. The authorized owner decides exceptions and any financial adjustment."
+    ],
+    "packet": "Return the order reference, customer's request, status evidence, authorized response and any pending fulfillment or billing action.",
+    "check": "Verify that the order and customer match before sharing details. Confirm that any financial adjustment or change was approved by the appropriate owner."
+  },
+  "email-helpdesk-support": {
+    "heading": "Turn shared mailbox requests into a reliable operating queue.",
+    "overview": "Email helpdesk support handles recurring written requests with an agreed response process and a trackable case history. The specialist reads the complete thread, checks whether work is already assigned and prepares a useful response or routing record. This helps avoid losing follow-up when multiple people share a mailbox.",
+    "tasks": [
+      "Review the thread, account context and linked ticket before sending an approved acknowledgment.",
+      "Apply the current response template and capture any missing facts required by the receiving team.",
+      "Record the owner, next update and accepted outcome in the ticket system or shared queue."
+    ],
+    "benefit": "Multiple replies can obscure the latest commitment; a single case reference keeps the conversation and next action together.",
+    "audiences": [
+      "B2B customer operations",
+      "internal IT teams",
+      "SaaS support desks"
+    ],
+    "tools": [
+      "Outlook or Gmail shared inbox",
+      "ticketing platform",
+      "approved reply templates"
+    ],
+    "faq": [
+      "Can email agents reply using our brand voice?",
+      "Yes, within the approved language guide and authority boundaries. Unusual commitments or sensitive messages need owner review."
+    ],
+    "packet": "Provide a thread-to-ticket record showing the latest customer question, approved reply, assigned owner and outstanding response checkpoint.",
+    "check": "Check that earlier commitments are preserved and duplicate threads are linked. Confirm the response uses current guidance."
+  },
+  "endpoint-device-management": {
+    "heading": "Keep endpoint requests and device handoffs traceable.",
+    "overview": "Endpoint device management support coordinates authorized device requests, inventory updates, provisioning dependencies and technician handoffs. A specialist can document the asset and assigned user, collect approved prerequisites and track the status of planned work. Device configuration, security policy and technical changes remain with the designated endpoint engineer.",
+    "tasks": [
+      "Match the device identifier, assigned user and approved request before updating the inventory or ticket.",
+      "Track provisioning, return or replacement prerequisites and raise missing approvals.",
+      "Record the authorized technician's outcome, outstanding work and next confirmation date."
+    ],
+    "benefit": "A device change without an asset reference creates inventory gaps; an evidence-linked lifecycle record helps the ownership team reconcile the change.",
+    "audiences": [
+      "IT asset teams",
+      "MSPs",
+      "distributed enterprise workforces"
+    ],
+    "tools": [
+      "Approved endpoint inventory",
+      "ITSM tickets",
+      "provisioning queue and device management records"
+    ],
+    "faq": [
+      "Can the assistant install software or change device policy?",
+      "Only actions covered by authorized procedures and assigned permissions are in scope. Privileged changes and policy decisions belong to the endpoint owner."
+    ],
+    "packet": "Maintain a device request record with asset ID, assigned user, required prerequisites, approved technician action and current lifecycle status.",
+    "check": "Reconcile the device reference with the approved inventory. Route discrepancies or unverified completion to the endpoint owner."
+  },
+  "helpdesk-quality-review": {
+    "heading": "Review the ticket record and the customer experience together.",
+    "overview": "Quality review helps service leaders examine whether support work meets agreed standards for accuracy, guidance, escalation and completion. Reviewers use representative tickets and authorized conversation records to identify issues and prepare coaching evidence. The service owner determines scoring policy, remediation decisions and the final quality criteria.",
+    "tasks": [
+      "Select samples that represent routine cases, reopens, escalations and unresolved work using the agreed method.",
+      "Compare the response and ticket fields with the current instructions and record specific evidence for each finding.",
+      "Maintain a corrective-action register with the responsible reviewer and a follow-up sample."
+    ],
+    "benefit": "A pleasant reply can conceal a weak handoff; reviewing both the interaction and final case state reveals operational defects.",
+    "audiences": [
+      "Customer support leaders",
+      "MSP quality teams",
+      "internal IT desks"
+    ],
+    "tools": [
+      "Authorized call/chat records",
+      "ticket platform",
+      "scorecard and coaching worklist"
+    ],
+    "faq": [
+      "Can the reviewer automatically penalize an agent?",
+      "The reviewer documents evidence and applies approved criteria. Personnel decisions and score calibration remain with authorized managers."
+    ],
+    "packet": "A completed sample review can identify the ticket, applicable policy, observed evidence, finding, calibration issue and corrective-action owner.",
+    "check": "Sample records against the same approved rubric. Distinguish a process or instruction defect from an individual coaching opportunity."
+  },
+  "helpdesk-service-level-agreements": {
+    "heading": "Define expectations that can be measured consistently.",
+    "overview": "SLA support helps document service priorities, response targets, reporting windows and escalation checkpoints for a help desk. The specialist can collect current process requirements, build a proposed operating definition and prepare representative measurement tests. The service owner approves the commitments and resolves disputed interpretations.",
+    "tasks": [
+      "Gather the existing priority matrix, coverage windows, pause conditions and agreement references.",
+      "Prepare sample SLA scenarios showing how the proposed clock behaves across updates and handoffs.",
+      "Maintain a review list for rejected measurements, uncovered exceptions and owner decisions."
+    ],
+    "benefit": "Different clock definitions create misleading reports; an approved measurement dictionary gives teams a consistent basis for review.",
+    "audiences": [
+      "MSPs",
+      "internal IT service management teams",
+      "B2B support providers"
+    ],
+    "tools": [
+      "ITSM SLA configuration",
+      "calendar definitions",
+      "reporting exports and review worksheets"
+    ],
+    "faq": [
+      "Can the assistant agree an SLA on behalf of the business?",
+      "The assistant may draft and organize the inputs. Authorized commercial and service owners approve commitments, exceptions and changes."
+    ],
+    "packet": "Deliver the approved measurement dictionary, priority definitions, coverage calendar, representative clock tests and disputes requiring sign-off.",
+    "check": "Check sample cases against the actual business-hour and pause rules. Record measurement gaps before publishing an SLA report."
+  },
+  "itsm-as-a-service": {
+    "heading": "Give service management routines a clear owner and cadence.",
+    "overview": "ITSM support organizes the administrative routines around incidents, requests, changes, problems and reporting. An agreed scope identifies which operating records and reviews the specialist can maintain. Service policies, technical implementation and production change authorization remain with designated owners.",
+    "tasks": [
+      "Maintain approved service management registers and link items to the appropriate workflow and owner.",
+      "Coordinate recurring operational reviews, collect evidence and track open follow-up decisions.",
+      "Prepare reports showing unresolved exceptions, overdue review dates and process changes awaiting approval."
+    ],
+    "benefit": "Service management records often become disconnected from action; an operating calendar keeps reviews and evidence visible.",
+    "audiences": [
+      "Internal IT operations",
+      "MSPs",
+      "businesses establishing ITSM governance"
+    ],
+    "tools": [
+      "ServiceNow",
+      "Jira Service Management or existing ITSM tools",
+      "knowledge base and review calendar"
+    ],
+    "faq": [
+      "Does ITSM support replace the service owner?",
+      "It supports documented coordination and evidence preparation. The service owner remains responsible for policy, approvals and operational decisions."
+    ],
+    "packet": "Prepare a routine review pack showing open incidents, requests, changes, problems and action owners in their proper categories.",
+    "check": "Confirm that ticket state and approval history match the authoritative ITSM records. Keep review actions distinct from production change decisions."
+  },
+  "jira-service-management-setup": {
+    "heading": "Prepare a service desk configuration that can be reviewed before rollout.",
+    "overview": "Jira Service Management setup support assists with the requirements, proposed request forms, routing and practical tests needed for a new or revised service desk. A specialist can document how users and agents should interact with the project and organize accepted change proposals. The authorized administrator controls configuration and deployment.",
+    "tasks": [
+      "Collect representative requests and define the proposed fields, queues and entry criteria.",
+      "Document routing behavior, notifications and SLA requirements for administrator review.",
+      "Run approved test cases in the permitted environment and record expected versus observed results."
+    ],
+    "benefit": "Project settings can create unintended routing changes; explicit test cases and an approval record give owners a safer review path.",
+    "audiences": [
+      "Atlassian service teams",
+      "internal support operations",
+      "MSPs using Jira"
+    ],
+    "tools": [
+      "Jira Service Management",
+      "approved sandbox project",
+      "workflow and test register"
+    ],
+    "faq": [
+      "Can you configure the production project directly?",
+      "Only within permissions and procedures approved by your administrator. Changes affecting routing, access or customer communication require the authorized release decision."
+    ],
+    "packet": "Return proposed forms, queues, transitions, notification requirements, sample test results and outstanding administrator decisions.",
+    "check": "Check the test result against the intended customer and agent experience. Flag access or notification behavior that differs from the approved design."
+  },
+  "knowledge-base-maintenance": {
+    "heading": "Keep guidance aligned with the support team's actual procedures.",
+    "overview": "Knowledge base maintenance organizes the instructions that agents and users depend on. The specialist can locate outdated articles, prepare reviewed edits and coordinate approvals after process changes. A versioned register keeps ownership, source instructions and review dates visible while technical content stays under qualified review.",
+    "tasks": [
+      "Inventory the approved articles and identify missing sources, obsolete screenshots or overdue review dates.",
+      "Draft updates from current procedures and route them to the people who can verify the steps.",
+      "Track publication decisions, superseded versions and feedback from agents using the article."
+    ],
+    "benefit": "Agents can follow outdated instructions when procedures change; a review calendar links articles to current authoritative guidance.",
+    "audiences": [
+      "SaaS teams",
+      "IT help desks",
+      "MSPs maintaining knowledge libraries"
+    ],
+    "tools": [
+      "Confluence",
+      "SharePoint or approved knowledge base",
+      "version history and review worklist"
+    ],
+    "faq": [
+      "Can an assistant publish troubleshooting guidance without technical review?",
+      "Drafts can be organized and prepared, but technical instructions and security-sensitive changes should be approved by the designated knowledge owner."
+    ],
+    "packet": "Maintain an article register with source procedure, revision status, technical reviewer, publication decision and next review date.",
+    "check": "Sample the latest approved article against its current source instructions. Track retired or conflicting guidance rather than silently replacing it."
+  },
+  "l3-l4-escalation-support": {
+    "heading": "Give advanced technical owners an organized escalation packet.",
+    "overview": "Senior escalation support connects first-line and advanced technical teams by maintaining evidence, assignment and communication checkpoints. The specialist prepares the issue record and tracks the next owner while qualified engineers perform advanced investigation. This helps keep users informed without promising a technical resolution or vendor outcome.",
+    "tasks": [
+      "Gather the original issue, affected service, authorized evidence and troubleshooting already performed.",
+      "Confirm the advanced support intake requirements and attach the relevant ticket references.",
+      "Track vendor or engineer ownership, pending diagnostics and the approved next update."
+    ],
+    "benefit": "Senior engineers lose time when earlier context is missing; a concise escalation packet keeps known facts and open questions together.",
+    "audiences": [
+      "MSPs",
+      "enterprise IT desks",
+      "SaaS technical support"
+    ],
+    "tools": [
+      "ITSM escalation queue",
+      "engineering issue tracker",
+      "approved vendor portal"
+    ],
+    "faq": [
+      "Can first-line staff perform L3 or L4 diagnostics?",
+      "The role coordinates the authorized handoff and evidence. Advanced diagnosis and configuration decisions stay with the qualified technical owner."
+    ],
+    "packet": "Provide the issue history, affected environment, earlier checks, supporting evidence and accepted technical or vendor owner.",
+    "check": "Verify that advanced support receives the required context and that any open technical question remains assigned. Record an authorized update for the user."
+  },
+  "level-one-ticket-triage": {
+    "heading": "Send the right ticket to the right owner with enough context.",
+    "overview": "First-line triage reviews incoming requests, determines the category under written rules and gathers the minimum facts needed for routing. It helps engineers and service owners receive a coherent record rather than a bare subject line. A specialist preserves uncertainty when a request does not fit the approved priority or ownership matrix.",
+    "tasks": [
+      "Check the requester's context, affected service and required fields before selecting a category.",
+      "Apply the documented impact and urgency criteria and flag unclear or related incidents for review.",
+      "Assign the authorized queue and track any returned tickets to improve the routing guide."
+    ],
+    "benefit": "Incorrect priorities can delay important work; a clear triage matrix and correction register help owners review the intake process.",
+    "audiences": [
+      "IT service desks",
+      "MSPs",
+      "internal application support teams"
+    ],
+    "tools": [
+      "ServiceNow",
+      "Zendesk or Jira Service Management",
+      "intake fields and routing matrix"
+    ],
+    "faq": [
+      "Can triage declare a major incident?",
+      "It identifies and routes observable signals using approved criteria. The designated incident owner decides severity and major incident status."
+    ],
+    "packet": "A completed intake record shows the request category, permitted impact and urgency fields, routing rationale and receiving queue.",
+    "check": "Review returned or reclassified tickets against the written matrix. Confirm that possible incident or security signals follow the separate escalation route."
+  },
+  "managed-vpn-support-services": {
+    "heading": "Capture remote access symptoms and route exceptions safely.",
+    "overview": "VPN support helps a service desk organize authorized first-response requests from remote users. The specialist records the approved client, device, network context and reported errors, and follows the permitted checks. Sensitive access changes and network configuration remain with the VPN administrator.",
+    "tasks": [
+      "Confirm the user's approved access context and exact symptom without requesting passwords or secret keys.",
+      "Follow the current documented first-response procedure and record which permitted checks have been completed.",
+      "Send unresolved connectivity, policy or identity exceptions to the network owner with source evidence."
+    ],
+    "benefit": "Remote employees may report the same symptom for different reasons; a structured intake record gives the engineer useful context without guessing the cause.",
+    "audiences": [
+      "Remote workforces",
+      "MSPs",
+      "enterprise network desks"
+    ],
+    "tools": [
+      "Approved VPN client support queue",
+      "ITSM tickets",
+      "access owner directory"
+    ],
+    "faq": [
+      "Can the specialist bypass a VPN restriction?",
+      "No. Administrative or security-policy exceptions require the designated network or security owner's authorization."
+    ],
+    "packet": "Return the approved user/device reference, reported symptom, permitted check history and administrator escalation ticket.",
+    "check": "Check that no passwords or recovery secrets enter the record. Verify that network-policy or unresolved access questions are routed to the responsible owner."
+  },
+  "microsoft-365-user-support": {
+    "heading": "Organize everyday Microsoft 365 requests for the correct owner.",
+    "overview": "Microsoft 365 user support helps capture questions about approved applications, account access and routine user issues. The support specialist follows the company's service guidance and records affected users, applications and error context. Tenant-wide settings, licensing decisions and administrative actions remain with the designated administrator.",
+    "tasks": [
+      "Determine whether the issue affects Outlook, Teams, OneDrive or another supported application.",
+      "Capture relevant error context and follow only the approved user-level response procedure.",
+      "Route tenant, licensing or permission exceptions using the authorized Microsoft 365 support queue."
+    ],
+    "benefit": "Different application issues often arrive through the same mailbox; consistent categorization helps administrators see which work needs specialist involvement.",
+    "audiences": [
+      "Organizations using Microsoft 365",
+      "MSPs",
+      "internal collaboration desks"
+    ],
+    "tools": [
+      "Microsoft 365 approved administrative intake",
+      "ticketing platform",
+      "knowledge guides"
+    ],
+    "faq": [
+      "Can support staff change tenant-wide security settings?",
+      "The authorized tenant administrator makes security and configuration decisions. The support role can organize requests and document the approved outcome."
+    ],
+    "packet": "A handoff identifies the affected application, authorized user context, reported errors, completed approved steps and administrator question.",
+    "check": "Confirm whether the issue concerns user guidance or tenant administration. Keep licensing, access policy and security changes in the authorized review queue."
+  },
+  "mobile-app-support-services": {
+    "heading": "Capture mobile issues with useful version and device context.",
+    "overview": "Mobile app help desk support organizes routine user questions, account issues and reported app defects. A specialist records the relevant operating system, app version, reported behavior and approved troubleshooting history. Engineering and account owners review exceptions and decide on product fixes or account changes.",
+    "tasks": [
+      "Collect the device model, app version, affected workflow and relevant time of the reported issue.",
+      "Provide approved user guidance and record any result or remaining symptom.",
+      "Route potential defects or account exceptions with redacted supporting information and next owner."
+    ],
+    "benefit": "A report without version context can be difficult to reproduce; a consistent mobile intake record helps engineering assess it.",
+    "audiences": [
+      "Mobile SaaS teams",
+      "consumer app businesses",
+      "ecommerce applications"
+    ],
+    "tools": [
+      "Help desk tickets",
+      "app version records",
+      "bug tracker and approved support guides"
+    ],
+    "faq": [
+      "Can the specialist approve an app store release?",
+      "The specialist can prepare user feedback and issue evidence. The product and engineering owners approve fixes and release decisions."
+    ],
+    "packet": "Provide the app version, device context, user-reported behavior, permitted evidence and associated product or engineering ticket.",
+    "check": "Check that reproduction details reflect the actual affected version. Separate a known guidance issue from an unresolved defect or account exception."
+  },
+  "msp-helpdesk-onboarding": {
+    "heading": "Prepare each MSP client queue before live support starts.",
+    "overview": "MSP helpdesk onboarding establishes which client organizations, systems, users and support categories belong in a released operating scope. The specialist coordinates access requests, gathers approved instructions and prepares representative practice cases. Client permissions and service commitments are confirmed by the authorized MSP and customer owners.",
+    "tasks": [
+      "Compile the approved client inventory, service agreements and escalation contacts.",
+      "Prepare a client-specific intake and identity-verification guide with sample tickets.",
+      "Track access and training prerequisites and document the readiness decision for each client queue."
+    ],
+    "benefit": "Similar client environments can be confused; client-specific scope and approved access records help maintain clear boundaries.",
+    "audiences": [
+      "Managed service providers",
+      "outsourced IT operations",
+      "support desks adding client accounts"
+    ],
+    "tools": [
+      "PSA or ITSM platform",
+      "client system inventory",
+      "knowledge base and readiness checklist"
+    ],
+    "faq": [
+      "Can agents share one set of credentials across clients?",
+      "Access follows the approved named-user and client separation policy. Credential exceptions and privileged access require the relevant system owner."
+    ],
+    "packet": "The onboarding packet contains the client-specific service scope, approved access procedure, supported request examples, training status and readiness reviewer.",
+    "check": "Verify that the client environment and permissions match the agreed scope. Record owner sign-off before beginning the new queue."
+  },
+  "multi-tier-technical-support-outsourcing": {
+    "heading": "Make each technical support tier's role explicit.",
+    "overview": "Multi-tier support coordination defines how straightforward requests move from intake through more advanced technical queues. A specialist can maintain the coverage map, capture escalation evidence and track accepted ownership. Each tier works under its skill and permission boundaries, with technical decisions assigned to the qualified owner.",
+    "tasks": [
+      "Map the supported issue types and entry criteria for each tier with service owners.",
+      "Prepare representative handoff scenarios and identify what the receiving tier needs to review.",
+      "Track wrong-tier returns, unresolved exceptions and accepted ownership through the agreed process."
+    ],
+    "benefit": "A ticket may bounce between teams when boundaries are vague; documented handoff criteria clarify what each tier receives.",
+    "audiences": [
+      "MSPs",
+      "enterprise IT",
+      "customer-facing technical operations"
+    ],
+    "tools": [
+      "ITSM queue routing",
+      "tier-specific playbooks",
+      "evidence and escalation records"
+    ],
+    "faq": [
+      "Will the team independently solve every tier's requests?",
+      "Agree the actual competencies and authorized procedures for each tier. Complex or high-impact decisions remain with qualified designated owners."
+    ],
+    "packet": "Provide the tier map, supported request types, escalation triggers, sample handoff notes and any unresolved ownership decisions.",
+    "check": "Review cases returned by receiving tiers and identify missing context or classification errors. Confirm permission boundaries before expanding the tier scope."
+  },
+  "outsourced-helpdesk-for-cybersecurity-incident-triage": {
+    "heading": "Route suspected security incidents with clear evidence and urgency.",
+    "overview": "Cybersecurity incident triage support helps a first-line service desk recognize and report potential security concerns according to an approved defensive process. The specialist captures symptoms, affected systems and timestamps and routes the report to the security owner. Investigation, containment and disclosure decisions remain with authorized security personnel.",
+    "tasks": [
+      "Record the source report, observed symptom, affected account or system and time using approved channels.",
+      "Follow the client's documented security reporting and escalation procedure without expanding access or collecting secrets.",
+      "Preserve the source ticket and record the designated security owner's acceptance and next communication checkpoint."
+    ],
+    "benefit": "A potential security signal can be buried in routine support; a documented escalation path gives responders timely, traceable intake.",
+    "audiences": [
+      "Internal security teams",
+      "MSPs",
+      "regulated organizations with defined response ownership"
+    ],
+    "tools": [
+      "Approved incident reporting channel",
+      "ITSM records",
+      "security contact directory"
+    ],
+    "faq": [
+      "Can the help desk decide whether an event is a breach?",
+      "The desk captures and routes observable evidence. The authorized security and legal owners assess incident classification and disclosure obligations."
+    ],
+    "packet": "Return the source report, observed symptom, affected service and timestamp, escalation reference and accepted security owner.",
+    "check": "Check that the report is based on observed facts and uses approved reporting channels. Leave containment or classification decisions to security personnel."
+  },
+  "outsourced-helpdesk-ticket-backlog-cleanup-services": {
+    "heading": "Make unresolved backlog decisions visible before closing tickets.",
+    "overview": "Backlog cleanup helps service teams organize aged, duplicate or idle tickets and establish a defensible next action. A specialist can review existing records, group candidates and prepare recommendations under approved closure rules. The designated owner decides disputed or sensitive dispositions and confirms unresolved obligations.",
+    "tasks": [
+      "Inventory aged requests by status, owner, last update and relevant service category.",
+      "Link duplicate candidates and record evidence of related work without deleting source tickets.",
+      "Prepare a disposition worksheet for accepted extensions, follow-ups and owner-approved closures."
+    ],
+    "benefit": "Closing old tickets on age alone can hide unresolved requests; a reviewable disposition register helps managers inspect the backlog.",
+    "audiences": [
+      "MSPs",
+      "internal IT desks",
+      "customer support teams with accumulated cases"
+    ],
+    "tools": [
+      "ITSM exports",
+      "ticket history",
+      "duplicate references and disposition worksheet"
+    ],
+    "faq": [
+      "Can the specialist close every old ticket automatically?",
+      "Use the approved disposition rules and preserve exceptions for owner review. Unresolved requests or uncertain closure evidence stay in the appropriate queue."
+    ],
+    "packet": "Deliver a backlog worksheet with source ticket, age, current owner, duplicate candidate, proposed disposition and approval status.",
+    "check": "Sample closure candidates for evidence of accepted resolution. Hold ambiguous duplicates and cases with open commitments for owner review."
+  },
+  "outsourced-helpdesk-vendor-ticket-follow-up-services": {
+    "heading": "Track external support cases until the next owner can act.",
+    "overview": "Vendor ticket follow-up helps service desks maintain visibility into issues referred to outside providers. The specialist records the original internal ticket, vendor reference, latest status and expected response date. Contractual disputes, escalation commitments and technical decisions remain with the authorized vendor relationship and service owners.",
+    "tasks": [
+      "Confirm the vendor case reference and associated internal request before updating the tracker.",
+      "Log current responses, requested evidence and approved follow-up dates from the authorized vendor channel.",
+      "Route overdue or disputed cases with the documented history and the designated escalation owner."
+    ],
+    "benefit": "External case updates may never reach the internal queue; a linked vendor tracker keeps ownership and next actions visible.",
+    "audiences": [
+      "MSPs",
+      "IT procurement teams",
+      "internal service desks managing vendors"
+    ],
+    "tools": [
+      "Authorized vendor portal",
+      "ITSM tickets",
+      "email correspondence and escalation calendar"
+    ],
+    "faq": [
+      "Can the assistant agree to vendor charges or terms?",
+      "Administrative follow-up stays within the approved scope. Commercial changes, expenses and contractual commitments require the designated owner."
+    ],
+    "packet": "A vendor tracker should link the internal ticket, external case ID, last response, requested next step and the designated follow-up owner.",
+    "check": "Verify that the external response belongs to the correct case. Record changed dates or disputed outcomes as exceptions rather than implying resolution."
+  },
+  "outsourced-phone-customer-support": {
+    "heading": "Keep phone conversations connected to follow-up work.",
+    "overview": "Outsourced phone support receives customer calls, applies approved scripts and records structured outcomes. A specialist can identify the caller's purpose, provide permitted information and prepare an accountable transfer or callback. Sensitive details, refund decisions and technical judgments require the appropriate owner.",
+    "tasks": [
+      "Use the approved greeting and verification steps before accessing customer-specific details.",
+      "Capture the request, relevant context and any promised response window using current guidance.",
+      "Complete a permitted transfer or callback record with the receiving owner and confirmation of acceptance."
+    ],
+    "benefit": "A call can end without a usable record; a structured note helps the next team understand the request and its expected response.",
+    "audiences": [
+      "B2B service providers",
+      "ecommerce teams",
+      "SaaS support desks"
+    ],
+    "tools": [
+      "Approved telephony or contact-center platform",
+      "CRM",
+      "ticketing and call scripts"
+    ],
+    "faq": [
+      "Can agents make custom commitments to callers?",
+      "They may communicate authorized statements and actions. Commercial, legal or technical exceptions go to the responsible owner."
+    ],
+    "packet": "A call note can include the customer's request, verification status, approved answer or transfer, next response window and message owner.",
+    "check": "Review sample call notes against authorized records and guidance. Confirm that sensitive requests or commitments reached the designated approver."
+  },
+  "outsourced-remote-desktop-support-coordination-services": {
+    "heading": "Prepare authorized remote support sessions with a complete handoff.",
+    "overview": "Remote desktop support coordination handles the administrative steps around approved remote assistance. The specialist confirms the requested appointment, user and device context, and authorized support path. The technician owns the remote session and any technical changes, with access controlled by policy and user approval.",
+    "tasks": [
+      "Confirm the request, device reference and approved remote-support method before arranging a session.",
+      "Coordinate the appointment and record the authorized technician and expected communication channel.",
+      "Track completion evidence and unresolved work without collecting passwords or taking unauthorized remote control."
+    ],
+    "benefit": "Unclear remote-session authority can make users uncomfortable; a documented appointment and approval record clarifies who is responsible.",
+    "audiences": [
+      "MSPs",
+      "remote workforces",
+      "internal device support teams"
+    ],
+    "tools": [
+      "Authorized remote support scheduling",
+      "ITSM tickets",
+      "approved technician directory"
+    ],
+    "faq": [
+      "May an assistant remotely access a user's desktop without approval?",
+      "Remote access requires the organization's authorized process and any required user consent. The coordination role does not expand those permissions."
+    ],
+    "packet": "Provide the session request, approved method, device reference, scheduled technician and resulting status or outstanding work.",
+    "check": "Check the required authorization and client-approved support method before scheduling. Verify completion from the responsible technician's record."
+  },
+  "password-reset-and-account-creation-support": {
+    "heading": "Connect verification and provisioning requests to approved owners.",
+    "overview": "Combined password reset and account creation support coordinates recurring identity-related requests under a documented process. A specialist can prepare the request record, check the required information and track authorized completion. Identity exceptions, roles and privileges remain decisions for the system administrator.",
+    "tasks": [
+      "Record the requested action, account reference and approved identity-verification status without collecting credentials.",
+      "Check sponsor or access approvals for new accounts and route incomplete requests.",
+      "Maintain the status and exception record until the designated administrator confirms the authorized result."
+    ],
+    "benefit": "Combining resets and new account work without clear rules can cause mistakes; distinct request types and approval records preserve accountability.",
+    "audiences": [
+      "IT service desks",
+      "onboarding teams",
+      "managed service providers"
+    ],
+    "tools": [
+      "Approved identity request tools",
+      "account provisioning queue and ticketing records"
+    ],
+    "faq": [
+      "Can agents create administrator accounts as routine work?",
+      "Privileged account creation requires specific authorization and qualified administrator review. Routine support follows the approved role and verification policy."
+    ],
+    "packet": "Keep reset and account provisioning tickets separate, with the authorized verification, sponsor decision where required and administrator outcome attached.",
+    "check": "Check that credentials are never recorded in the case history. Route uncertain identity, role or privilege requests to the system owner."
+  },
+  "password-reset-coordination": {
+    "heading": "Keep reset requests within the approved recovery process.",
+    "overview": "Password reset coordination helps users reach the correct identity recovery path while keeping the request and its status visible. A specialist applies the released verification checklist and provides approved instructions or routes the issue to the identity owner. The process avoids collection of passwords, recovery secrets or unapproved identity evidence.",
+    "tasks": [
+      "Capture the affected account and requested recovery action using the authorized intake fields.",
+      "Follow the approved identity-verification procedure and route uncertain or failed checks for review.",
+      "Track the request outcome and the responsible administrator without storing credentials."
+    ],
+    "benefit": "Repeated reset requests can indicate unresolved access issues; a linked history gives the owner context for appropriate review.",
+    "audiences": [
+      "Internal IT desks",
+      "MSPs",
+      "SaaS account support"
+    ],
+    "tools": [
+      "Approved identity recovery portal",
+      "ticketing platform",
+      "user support guidance"
+    ],
+    "faq": [
+      "Can agents request a user's current password?",
+      "No. Recovery follows the approved identity process, and credentials or recovery secrets must not be collected through support notes."
+    ],
+    "packet": "Return the recovery request reference, permitted identity-check status, administrator route and authorized outcome.",
+    "check": "Check the process against the current recovery policy. Confirm that sensitive evidence and credential information stay outside the support note."
+  },
+  "proactive-user-assistance": {
+    "heading": "Use approved support signals to offer timely help.",
+    "overview": "Proactive assistance helps service teams follow up on defined indicators such as an incomplete onboarding task, a known service notice or an unresolved user support request. The specialist works from an approved list and communication template and records whether the user needs help. A responsible owner sets outreach criteria and handles adverse or sensitive outcomes.",
+    "tasks": [
+      "Review the authorized worklist, reason for outreach and eligible contact preferences.",
+      "Send the permitted helpful message or acknowledgment, preserving the original context and user response.",
+      "Route new requests to the correct support queue and update opt-out or follow-up status."
+    ],
+    "benefit": "A reminder without clear purpose can frustrate users; explicit triggers and contact preferences keep outreach relevant.",
+    "audiences": [
+      "SaaS onboarding organizations",
+      "internal employee support teams",
+      "customer success desks"
+    ],
+    "tools": [
+      "Approved CRM or help desk worklist",
+      "outbound templates",
+      "user preferences"
+    ],
+    "faq": [
+      "Can proactive assistance contact anyone in the database?",
+      "Use only an approved eligible list and respect contact preferences. Uncertain eligibility or sensitive outreach goes to the responsible owner."
+    ],
+    "packet": "Maintain the approved outreach trigger, contact preference, message version, user response and follow-up ticket or opt-out status.",
+    "check": "Sample the outreach reason against the eligible worklist. Confirm that opt-outs and requests for specialized assistance were handled through the approved route."
+  },
+  "root-cause-analysis-and-problem-management": {
+    "heading": "Organize recurring issues so technical owners can investigate patterns.",
+    "overview": "Problem management support helps a help desk connect repeated observations, incident timelines and prior work into a reviewable record. A specialist collects representative evidence, tracks problem actions and documents the current investigation status. Technical owners confirm root cause, select remediation and authorize changes.",
+    "tasks": [
+      "Group possible recurring issues using observed symptoms and approved categories without presuming a common cause.",
+      "Prepare a timeline with relevant tickets, changes and documented effects for investigator review.",
+      "Maintain the problem action register and record approved findings, owners and follow-up checks."
+    ],
+    "benefit": "Repeated workarounds can obscure a persistent issue; a consistent record helps problem owners identify what needs investigation.",
+    "audiences": [
+      "ITSM teams",
+      "MSPs",
+      "enterprise service operations"
+    ],
+    "tools": [
+      "Problem register",
+      "ITSM incident records",
+      "approved change history and action tracker"
+    ],
+    "faq": [
+      "Can the specialist declare a root cause based on ticket trends?",
+      "The specialist can organize patterns and evidence. Qualified technical owners validate causes and authorize remediation."
+    ],
+    "packet": "Prepare a problem register linking representative incidents, dated events, existing workarounds and pending investigation or remediation owners.",
+    "check": "Review the source timeline for conflicting evidence. Keep suspected causes distinct from conclusions validated by the technical owner."
+  },
+  "saas-user-support": {
+    "heading": "Make routine SaaS questions and exceptions easy to route.",
+    "overview": "SaaS user support covers authorized help with product usage, account questions and routine onboarding guidance. The help desk works from current instructions and records what the user is trying to accomplish. Product, billing or access decisions are assigned to the qualified owner, with a clear record of what was communicated.",
+    "tasks": [
+      "Capture the account, affected feature and user objective using the approved request fields.",
+      "Provide current guidance for supported tasks and record whether the user could proceed.",
+      "Route product bugs, billing disputes or permission exceptions with relevant evidence and ownership."
+    ],
+    "benefit": "Product questions can become unresolved account issues if context is missing; a service-specific record keeps the next response clear.",
+    "audiences": [
+      "Subscription software providers",
+      "B2B product teams",
+      "customer success organizations"
+    ],
+    "tools": [
+      "Help desk platform",
+      "approved product knowledge base",
+      "CRM and engineering tracker"
+    ],
+    "faq": [
+      "Can agents independently promise a feature or roadmap date?",
+      "They can share released product information. Roadmap promises, custom terms and technical decisions require an authorized owner."
+    ],
+    "packet": "The ticket record should identify the account, affected feature, approved user guidance, outcome and any product or billing escalation.",
+    "check": "Check that the response reflects the current product version and documentation. Route unverified feature behavior or custom commitments for owner review."
+  },
+  "scalable-helpdesk-capacity": {
+    "heading": "Expand support coverage around measured workload and review capacity.",
+    "overview": "Scalable help desk capacity helps a business plan the queues and staffing windows that need additional support as workload changes. The specialist can document observed volumes, coverage gaps, role requirements and overflow routes. Actual staffing commitments and performance expectations are confirmed with the responsible service owner.",
+    "tasks": [
+      "Collect current queue patterns, supported ticket types and the existing coverage calendar.",
+      "Prepare a scope proposal for the additional work windows, training and escalation requirements.",
+      "Track accepted work and return reasons during the agreed introductory review period."
+    ],
+    "benefit": "Extra staffing without review capacity can create inconsistent results; a defined pilot and acceptance criteria make scope expansion easier to assess.",
+    "audiences": [
+      "Seasonal ecommerce support",
+      "growing SaaS companies",
+      "MSPs"
+    ],
+    "tools": [
+      "Ticket exports",
+      "shift calendar",
+      "staffing scope and quality-review register"
+    ],
+    "faq": [
+      "Can you guarantee instant staffing expansion?",
+      "Agree the required skills, coverage hours, training and capacity together. Confirm availability and schedule before creating staffing commitments."
+    ],
+    "packet": "Deliver a coverage proposal mapping queues, demand patterns, expected work windows, training prerequisites and the review cadence.",
+    "check": "Review a sample of accepted and returned support items during the agreed ramp. Confirm availability and readiness before broadening coverage."
+  },
+  "slack-and-teams-it-helpdesk": {
+    "heading": "Move collaboration-channel requests into assigned service records.",
+    "overview": "Slack and Teams help desk support organizes approved IT requests that arrive in workplace collaboration channels. The specialist captures the relevant conversation and sends the request into the correct internal queue. This keeps sensitive information in designated systems and makes the next action accountable outside the original thread.",
+    "tasks": [
+      "Monitor only the approved support channels and capture the requester, issue and source thread.",
+      "Acknowledge routine requests using current templates and create or link the appropriate ticket.",
+      "Route private, access-related or security concerns to the designated confidential process."
+    ],
+    "benefit": "Chat requests can scroll out of view; a linked ticket preserves history and assigns follow-up ownership.",
+    "audiences": [
+      "Distributed companies",
+      "internal IT desks",
+      "MSPs supporting collaboration tools"
+    ],
+    "tools": [
+      "Slack or Microsoft Teams",
+      "authorized ticketing integration",
+      "approved channel map"
+    ],
+    "faq": [
+      "Can agents answer sensitive questions in public channels?",
+      "Use the approved channel and confidentiality rules. Sensitive account, personnel and security matters should move to the authorized private process."
+    ],
+    "packet": "Provide a linked source conversation, associated ticket, approved acknowledgment, responsible queue and next response checkpoint.",
+    "check": "Confirm that account-specific details are moved to the approved private channel. Verify that chat requests requiring work have a valid ticket."
+  },
+  "social-media-customer-support-outsourcing": {
+    "heading": "Handle public customer questions with a controlled private follow-up path.",
+    "overview": "Social media customer support helps businesses organize public comments and direct messages using approved responses and escalation rules. A specialist can acknowledge routine issues, preserve the conversation source and direct account-specific concerns into an authorized private channel. Brand policy and high-impact public commitments remain with the designated owner.",
+    "tasks": [
+      "Monitor the approved social channels and record the source, customer concern and response status.",
+      "Use authorized public replies and route personal account details to the approved private support path.",
+      "Track unresolved issues, moderation escalations and the responsible response owner."
+    ],
+    "benefit": "Public responses can create confusion if a case requires private context; a consistent handoff keeps the appropriate conversation channel clear.",
+    "audiences": [
+      "Retail brands",
+      "SaaS teams",
+      "customer operations managing social channels"
+    ],
+    "tools": [
+      "Approved social inbox",
+      "ticketing platform",
+      "moderation guide and response templates"
+    ],
+    "faq": [
+      "Can the specialist independently publish a public brand statement?",
+      "Routine responses follow the approved guide. Sensitive statements or reputationally significant responses require the authorized brand owner."
+    ],
+    "packet": "Maintain the channel reference, customer concern, approved public or private response, related ticket and moderation escalation status.",
+    "check": "Check that personal details are not retained in public replies. Route sensitive brand statements and unresolved complaints to their authorized owners."
+  },
+  "support-queue-reporting": {
+    "heading": "Turn queue activity into a report owners can reproduce.",
+    "overview": "Support queue reporting compiles current ticket states, backlog, handoff outcomes and approved service indicators into a consistent review record. A specialist helps define measurement sources and identify stale or missing fields. The service owner decides the interpretation, targets and response to performance exceptions.",
+    "tasks": [
+      "Collect approved exports and record the reporting period, queue filters and metric definitions.",
+      "Reconcile ticket totals, status categories, duplicates and excluded records against the agreed logic.",
+      "Prepare a report with source references, aged work, exceptions and action owners."
+    ],
+    "benefit": "Reports with different cutoff dates can misstate workload; a documented metric definition and source date support comparison over time.",
+    "audiences": [
+      "ITSM managers",
+      "MSP operations",
+      "customer support leaders"
+    ],
+    "tools": [
+      "Ticketing platform exports",
+      "approved dashboards",
+      "spreadsheet or BI reports"
+    ],
+    "faq": [
+      "Can the assistant adjust an SLA result to reflect exceptional cases?",
+      "The specialist documents the exception and its evidence. The designated owner approves changes to the measurement or interpretation."
+    ],
+    "packet": "Deliver the query definition, reporting period, source export, queue totals, SLA exceptions and named follow-up owners.",
+    "check": "Reconcile the report against source records and keep excluded statuses visible. Document changes to metric definitions for the service owner."
+  },
+  "ticket-escalation-coordination": {
+    "heading": "Connect unresolved tickets to a named next owner.",
+    "overview": "Ticket escalation coordination keeps work moving when a request requires authority or expertise beyond the current support desk. A specialist records the reason for escalation, evidence already collected and the expected receiving queue or person. This supports a clear ownership transfer without making unsupported technical or timing commitments.",
+    "tasks": [
+      "Identify the affected service, current impact and prior approved actions from the source ticket.",
+      "Use the written escalation matrix and capture the reason and acceptance requirements for the receiving team.",
+      "Track handoff acceptance, outstanding actions and the approved next user update."
+    ],
+    "benefit": "A forwarded ticket may remain unowned; explicit acceptance and a response checkpoint help preserve accountability.",
+    "audiences": [
+      "Internal IT operations",
+      "MSPs",
+      "multi-tier technical support teams"
+    ],
+    "tools": [
+      "Service desk escalation queue",
+      "owner directory",
+      "knowledge guidance and status register"
+    ],
+    "faq": [
+      "Does an escalation mean the problem is resolved?",
+      "Escalation transfers responsibility according to the agreed procedure. The qualified receiving owner confirms the resolution or next action."
+    ],
+    "packet": "Provide a clear escalation packet with source ticket, affected service, actual impact, earlier actions, accepted receiving queue and next update.",
+    "check": "Check that the receiving owner has accepted the transfer. Keep unresolved items open with the assigned owner and customer response checkpoint."
+  },
+  "white-label-help-desk-support": {
+    "heading": "Deliver approved support under a consistent client brand.",
+    "overview": "White-label help desk support gives a partner a defined customer-facing queue operated with its approved greetings, responses and operating rules. The support specialist follows the client-specific service scope and maintains separate records for each supported account. Branding, communication permissions and service commitments remain with the accountable partner.",
+    "tasks": [
+      "Confirm the applicable partner brand, account context and approved response templates before handling a case.",
+      "Capture supported inquiries and transfer exceptions using the correct client-specific ownership directory.",
+      "Record the case history and accepted next action in the designated system for that partner."
+    ],
+    "benefit": "Support teams working across brands can mix up instructions; client-specific templates and record separation support consistent communications.",
+    "audiences": [
+      "MSPs",
+      "IT service firms",
+      "agencies offering branded support"
+    ],
+    "tools": [
+      "Client-approved ticketing platform",
+      "brand response guide",
+      "account directory and escalation workflow"
+    ],
+    "faq": [
+      "Can the team represent any partner brand immediately?",
+      "Scope the authorized brand, channels, required language and approved instructions during intake. Start coverage once the relevant prerequisites have been confirmed."
+    ],
+    "packet": "A partner-specific case record links the approved brand, source request, response guide version, customer update and accepted next owner.",
+    "check": "Review sample replies for the correct partner identity and response language. Confirm that account records and permissions remain separated."
+  }
+}

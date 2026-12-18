@@ -122,7 +122,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <p className="hd-lead">{photo.summary}</p>
             <div className="hd-actions"><a className="btn primary" href="/contact-us">Discuss this service</a><a className="hd-text-link" href="#scope">Explore the scope</a></div>
           </div>
-          <Image className="service-hero-image hd-photo" src={photoPath} alt={photoAlt} width={1200} height={800} priority sizes="(max-width: 840px) 92vw, 48vw" />
+          <Image unoptimized className="service-hero-image hd-photo" src={photoPath} alt={photoAlt} width={1200} height={800} priority sizes="(max-width: 840px) 92vw, 48vw" />
         </div>
       </section>
 

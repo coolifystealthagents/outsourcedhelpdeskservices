@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/help-desk-support-outsourcing.before.md",
+  "before_sha256": "be8f442861f7aa6fe3b9e59c0f76e6d971cc985adcd39bd72309b93ad3662efe",
+  "audit_path": "publishing/humanizer/help-desk-support-outsourcing.audit.md",
+  "final_sha256": "0f3b8f7f21ff6fc4146f34863a40138644a7f3cc1533998cb6ee289ec8fbb3c0",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Help desk support outsourcing",
+    "Overview of help desk support outsourcing options",
+    "Top outsourcing companies and their offerings",
+    "Comparison of outsourced vs in-house help desk support",
+    "Benefits and drawbacks of outsourcing",
+    "Guidance on selecting the right outsourcing partner",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

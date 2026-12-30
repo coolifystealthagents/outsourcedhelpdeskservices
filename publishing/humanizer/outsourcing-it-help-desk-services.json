@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-it-help-desk-services.before.md",
+  "before_sha256": "fe7c301f04fcf101963a1a4495af7c27c06dae5d5e5a76c764e851deaaff8c65",
+  "audit_path": "publishing/humanizer/outsourcing-it-help-desk-services.audit.md",
+  "final_sha256": "db3ae9b44696557cd98770526fcff7a2000a41610a293ee0fd207f80edbd94f2",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing IT help desk services",
+    "What is IT help desk outsourcing?",
+    "Pros and cons of outsourcing IT help desk",
+    "Factors influencing the outsourcing decision",
+    "Comparing in-house vs outsourced help desk",
+    "How outsourcing impacts business operations",
+    "Best practices for managing outsourced help desk",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/help-desk-outsourcing-companies.before.md",
+  "before_sha256": "3f6deef7e63c6d245953de76f97975a17a88c3b1ca4eca2e8f2ab48fab25a29f",
+  "audit_path": "publishing/humanizer/help-desk-outsourcing-companies.audit.md",
+  "final_sha256": "ddf981849dc18a2ccfecf90f8338b086b0c0ac83ee68482892385431ab8f97b1",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Help Desk Outsourcing Companies",
+    "Criteria for evaluating providers",
+    "Top 14 outsourced phone support services",
+    "Leading help desk technology providers",
+    "How to choose the right company for your business",
+    "Summary and recommendations",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
